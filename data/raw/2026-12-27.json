@@ -1,28 +1,90 @@
 {
  "sleep": {
   "dailySleepDTO": {
-   "id": null,
+   "id": 1798341057000,
    "userProfilePK": 105119040,
    "calendarDate": "2026-12-27",
-   "sleepTimeSeconds": null,
-   "napTimeSeconds": null,
-   "sleepWindowConfirmed": null,
-   "sleepWindowConfirmationType": null,
-   "sleepStartTimestampGMT": null,
-   "sleepEndTimestampGMT": null,
-   "sleepStartTimestampLocal": null,
-   "sleepEndTimestampLocal": null,
+   "sleepTimeSeconds": 24900,
+   "napTimeSeconds": 0,
+   "sleepWindowConfirmed": true,
+   "sleepWindowConfirmationType": "enhanced_confirmed_final",
+   "sleepStartTimestampGMT": 1798341057000,
+   "sleepEndTimestampGMT": 1798367457000,
+   "sleepStartTimestampLocal": 1798344657000,
+   "sleepEndTimestampLocal": 1798371057000,
    "autoSleepStartTimestampGMT": null,
    "autoSleepEndTimestampGMT": null,
    "sleepQualityTypePK": null,
    "sleepResultTypePK": null,
-   "unmeasurableSleepSeconds": null,
-   "deepSleepSeconds": null,
-   "lightSleepSeconds": null,
-   "remSleepSeconds": null,
-   "awakeSleepSeconds": null,
-   "deviceRemCapable": false,
+   "unmeasurableSleepSeconds": 0,
+   "deepSleepSeconds": 7320,
+   "lightSleepSeconds": 14160,
+   "remSleepSeconds": 3420,
+   "awakeSleepSeconds": 1500,
+   "deviceRemCapable": true,
    "retro": false,
+   "sleepFromDevice": true,
+   "averageRespirationValue": 12.0,
+   "lowestRespirationValue": 9.0,
+   "highestRespirationValue": 16.0,
+   "awakeCount": 2,
+   "avgSleepStress": 7.0,
+   "ageGroup": "ADULT",
+   "avgHeartRate": 47.0,
+   "sleepScoreFeedback": "POSITIVE_RECOVERING",
+   "sleepScoreInsight": "POSITIVE_LATE_BED_TIME",
+   "sleepScorePersonalizedInsight": "STRESS_POS_EXCELLENT_OR_GOOD_SLEEP_VERY_RESTFUL_DAY",
+   "sleepScores": {
+    "totalDuration": {
+     "qualifierKey": "FAIR",
+     "optimalStart": 28800.0,
+     "optimalEnd": 28800.0
+    },
+    "stress": {
+     "qualifierKey": "EXCELLENT",
+     "optimalStart": 0.0,
+     "optimalEnd": 15.0
+    },
+    "awakeCount": {
+     "qualifierKey": "FAIR",
+     "optimalStart": 0.0,
+     "optimalEnd": 1.0
+    },
+    "overall": {
+     "value": 80,
+     "qualifierKey": "GOOD"
+    },
+    "remPercentage": {
+     "value": 14,
+     "qualifierKey": "FAIR",
+     "optimalStart": 21.0,
+     "optimalEnd": 31.0,
+     "idealStartInSeconds": 5229.0,
+     "idealEndInSeconds": 7719.0
+    },
+    "restlessness": {
+     "qualifierKey": "FAIR",
+     "optimalStart": 0.0,
+     "optimalEnd": 5.0
+    },
+    "lightPercentage": {
+     "value": 57,
+     "qualifierKey": "EXCELLENT",
+     "optimalStart": 30.0,
+     "optimalEnd": 64.0,
+     "idealStartInSeconds": 7470.0,
+     "idealEndInSeconds": 15936.0
+    },
+    "deepPercentage": {
+     "value": 29,
+     "qualifierKey": "EXCELLENT",
+     "optimalStart": 16.0,
+     "optimalEnd": 33.0,
+     "idealStartInSeconds": 3984.0,
+     "idealEndInSeconds": 8217.0
+    }
+   },
+   "sleepVersion": 2,
    "sleepNeed": {
     "userProfilePk": 105119040,
     "calendarDate": "2026-12-27",
@@ -37,14 +99,6915 @@
     "napAdjustment": "NO_CHANGE",
     "displayedForTheDay": false,
     "preferredActivityTracker": true
+   },
+   "nextSleepNeed": {
+    "userProfilePk": 105119040,
+    "calendarDate": "2026-12-28",
+    "deviceId": 3624100789,
+    "timestampGmt": "2026-12-27T11:20:57",
+    "baseline": 480,
+    "actual": 480,
+    "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
+    "trainingFeedback": "NO_CHANGE",
+    "sleepHistoryAdjustment": "NO_CHANGE",
+    "hrvAdjustment": "NO_CHANGE",
+    "napAdjustment": "NO_CHANGE",
+    "displayedForTheDay": false,
+    "preferredActivityTracker": true
    }
   },
-  "sleepMovement": null,
-  "remSleepData": null,
-  "sleepLevels": null
+  "sleepMovement": [
+   {
+    "startGMT": "2026-12-27T02:10:00.0",
+    "endGMT": "2026-12-27T02:11:00.0",
+    "activityLevel": 5.662114781756195
+   },
+   {
+    "startGMT": "2026-12-27T02:11:00.0",
+    "endGMT": "2026-12-27T02:12:00.0",
+    "activityLevel": 5.220836738467199
+   },
+   {
+    "startGMT": "2026-12-27T02:12:00.0",
+    "endGMT": "2026-12-27T02:13:00.0",
+    "activityLevel": 4.765043085989303
+   },
+   {
+    "startGMT": "2026-12-27T02:13:00.0",
+    "endGMT": "2026-12-27T02:14:00.0",
+    "activityLevel": 4.304549553681692
+   },
+   {
+    "startGMT": "2026-12-27T02:14:00.0",
+    "endGMT": "2026-12-27T02:15:00.0",
+    "activityLevel": 3.8522038047478118
+   },
+   {
+    "startGMT": "2026-12-27T02:15:00.0",
+    "endGMT": "2026-12-27T02:16:00.0",
+    "activityLevel": 3.4216374327354537
+   },
+   {
+    "startGMT": "2026-12-27T02:16:00.0",
+    "endGMT": "2026-12-27T02:17:00.0",
+    "activityLevel": 3.025988256028071
+   },
+   {
+    "startGMT": "2026-12-27T02:17:00.0",
+    "endGMT": "2026-12-27T02:18:00.0",
+    "activityLevel": 2.6793470223420908
+   },
+   {
+    "startGMT": "2026-12-27T02:18:00.0",
+    "endGMT": "2026-12-27T02:19:00.0",
+    "activityLevel": 2.39200855425805
+   },
+   {
+    "startGMT": "2026-12-27T02:19:00.0",
+    "endGMT": "2026-12-27T02:20:00.0",
+    "activityLevel": 2.1726459376070704
+   },
+   {
+    "startGMT": "2026-12-27T02:20:00.0",
+    "endGMT": "2026-12-27T02:21:00.0",
+    "activityLevel": 2.022724440681208
+   },
+   {
+    "startGMT": "2026-12-27T02:21:00.0",
+    "endGMT": "2026-12-27T02:22:00.0",
+    "activityLevel": 1.9354958149214068
+   },
+   {
+    "startGMT": "2026-12-27T02:22:00.0",
+    "endGMT": "2026-12-27T02:23:00.0",
+    "activityLevel": 1.897304021148369
+   },
+   {
+    "startGMT": "2026-12-27T02:23:00.0",
+    "endGMT": "2026-12-27T02:24:00.0",
+    "activityLevel": 1.8924145480336072
+   },
+   {
+    "startGMT": "2026-12-27T02:24:00.0",
+    "endGMT": "2026-12-27T02:25:00.0",
+    "activityLevel": 1.9039423500170678
+   },
+   {
+    "startGMT": "2026-12-27T02:25:00.0",
+    "endGMT": "2026-12-27T02:26:00.0",
+    "activityLevel": 1.903082833328482
+   },
+   {
+    "startGMT": "2026-12-27T02:26:00.0",
+    "endGMT": "2026-12-27T02:27:00.0",
+    "activityLevel": 1.903613145536387
+   },
+   {
+    "startGMT": "2026-12-27T02:27:00.0",
+    "endGMT": "2026-12-27T02:28:00.0",
+    "activityLevel": 1.900223756588871
+   },
+   {
+    "startGMT": "2026-12-27T02:28:00.0",
+    "endGMT": "2026-12-27T02:29:00.0",
+    "activityLevel": 1.8930650108311786
+   },
+   {
+    "startGMT": "2026-12-27T02:29:00.0",
+    "endGMT": "2026-12-27T02:30:00.0",
+    "activityLevel": 1.8796755354736434
+   },
+   {
+    "startGMT": "2026-12-27T02:30:00.0",
+    "endGMT": "2026-12-27T02:31:00.0",
+    "activityLevel": 1.8582137288769276
+   },
+   {
+    "startGMT": "2026-12-27T02:31:00.0",
+    "endGMT": "2026-12-27T02:32:00.0",
+    "activityLevel": 1.8272578322328112
+   },
+   {
+    "startGMT": "2026-12-27T02:32:00.0",
+    "endGMT": "2026-12-27T02:33:00.0",
+    "activityLevel": 1.7863999427414679
+   },
+   {
+    "startGMT": "2026-12-27T02:33:00.0",
+    "endGMT": "2026-12-27T02:34:00.0",
+    "activityLevel": 1.7365911325519492
+   },
+   {
+    "startGMT": "2026-12-27T02:34:00.0",
+    "endGMT": "2026-12-27T02:35:00.0",
+    "activityLevel": 1.6826279777240853
+   },
+   {
+    "startGMT": "2026-12-27T02:35:00.0",
+    "endGMT": "2026-12-27T02:36:00.0",
+    "activityLevel": 1.6195182112400373
+   },
+   {
+    "startGMT": "2026-12-27T02:36:00.0",
+    "endGMT": "2026-12-27T02:37:00.0",
+    "activityLevel": 1.5629796585304059
+   },
+   {
+    "startGMT": "2026-12-27T02:37:00.0",
+    "endGMT": "2026-12-27T02:38:00.0",
+    "activityLevel": 1.5233644191554911
+   },
+   {
+    "startGMT": "2026-12-27T02:38:00.0",
+    "endGMT": "2026-12-27T02:39:00.0",
+    "activityLevel": 1.5126200811460182
+   },
+   {
+    "startGMT": "2026-12-27T02:39:00.0",
+    "endGMT": "2026-12-27T02:40:00.0",
+    "activityLevel": 1.5431704126485923
+   },
+   {
+    "startGMT": "2026-12-27T02:40:00.0",
+    "endGMT": "2026-12-27T02:41:00.0",
+    "activityLevel": 1.61444421210878
+   },
+   {
+    "startGMT": "2026-12-27T02:41:00.0",
+    "endGMT": "2026-12-27T02:42:00.0",
+    "activityLevel": 1.7282523017462208
+   },
+   {
+    "startGMT": "2026-12-27T02:42:00.0",
+    "endGMT": "2026-12-27T02:43:00.0",
+    "activityLevel": 1.8811931663656951
+   },
+   {
+    "startGMT": "2026-12-27T02:43:00.0",
+    "endGMT": "2026-12-27T02:44:00.0",
+    "activityLevel": 2.0617710637521416
+   },
+   {
+    "startGMT": "2026-12-27T02:44:00.0",
+    "endGMT": "2026-12-27T02:45:00.0",
+    "activityLevel": 2.2593483333523805
+   },
+   {
+    "startGMT": "2026-12-27T02:45:00.0",
+    "endGMT": "2026-12-27T02:46:00.0",
+    "activityLevel": 2.466248643776982
+   },
+   {
+    "startGMT": "2026-12-27T02:46:00.0",
+    "endGMT": "2026-12-27T02:47:00.0",
+    "activityLevel": 2.6763859128634704
+   },
+   {
+    "startGMT": "2026-12-27T02:47:00.0",
+    "endGMT": "2026-12-27T02:48:00.0",
+    "activityLevel": 2.8797025829427816
+   },
+   {
+    "startGMT": "2026-12-27T02:48:00.0",
+    "endGMT": "2026-12-27T02:49:00.0",
+    "activityLevel": 3.0679609183915457
+   },
+   {
+    "startGMT": "2026-12-27T02:49:00.0",
+    "endGMT": "2026-12-27T02:50:00.0",
+    "activityLevel": 3.2344618347639313
+   },
+   {
+    "startGMT": "2026-12-27T02:50:00.0",
+    "endGMT": "2026-12-27T02:51:00.0",
+    "activityLevel": 3.373474689096617
+   },
+   {
+    "startGMT": "2026-12-27T02:51:00.0",
+    "endGMT": "2026-12-27T02:52:00.0",
+    "activityLevel": 3.4798524844108476
+   },
+   {
+    "startGMT": "2026-12-27T02:52:00.0",
+    "endGMT": "2026-12-27T02:53:00.0",
+    "activityLevel": 3.5507808747507745
+   },
+   {
+    "startGMT": "2026-12-27T02:53:00.0",
+    "endGMT": "2026-12-27T02:54:00.0",
+    "activityLevel": 3.5839308294362215
+   },
+   {
+    "startGMT": "2026-12-27T02:54:00.0",
+    "endGMT": "2026-12-27T02:55:00.0",
+    "activityLevel": 3.5781089562976036
+   },
+   {
+    "startGMT": "2026-12-27T02:55:00.0",
+    "endGMT": "2026-12-27T02:56:00.0",
+    "activityLevel": 3.5328840943437108
+   },
+   {
+    "startGMT": "2026-12-27T02:56:00.0",
+    "endGMT": "2026-12-27T02:57:00.0",
+    "activityLevel": 3.450255776561429
+   },
+   {
+    "startGMT": "2026-12-27T02:57:00.0",
+    "endGMT": "2026-12-27T02:58:00.0",
+    "activityLevel": 3.331976061196456
+   },
+   {
+    "startGMT": "2026-12-27T02:58:00.0",
+    "endGMT": "2026-12-27T02:59:00.0",
+    "activityLevel": 3.1808024873740566
+   },
+   {
+    "startGMT": "2026-12-27T02:59:00.0",
+    "endGMT": "2026-12-27T03:00:00.0",
+    "activityLevel": 3.002438334103482
+   },
+   {
+    "startGMT": "2026-12-27T03:00:00.0",
+    "endGMT": "2026-12-27T03:01:00.0",
+    "activityLevel": 2.802969456916456
+   },
+   {
+    "startGMT": "2026-12-27T03:01:00.0",
+    "endGMT": "2026-12-27T03:02:00.0",
+    "activityLevel": 2.586933795159912
+   },
+   {
+    "startGMT": "2026-12-27T03:02:00.0",
+    "endGMT": "2026-12-27T03:03:00.0",
+    "activityLevel": 2.360600095234328
+   },
+   {
+    "startGMT": "2026-12-27T03:03:00.0",
+    "endGMT": "2026-12-27T03:04:00.0",
+    "activityLevel": 2.1289580713600786
+   },
+   {
+    "startGMT": "2026-12-27T03:04:00.0",
+    "endGMT": "2026-12-27T03:05:00.0",
+    "activityLevel": 1.9052006135273238
+   },
+   {
+    "startGMT": "2026-12-27T03:05:00.0",
+    "endGMT": "2026-12-27T03:06:00.0",
+    "activityLevel": 1.693042672436113
+   },
+   {
+    "startGMT": "2026-12-27T03:06:00.0",
+    "endGMT": "2026-12-27T03:07:00.0",
+    "activityLevel": 1.4985229593690086
+   },
+   {
+    "startGMT": "2026-12-27T03:07:00.0",
+    "endGMT": "2026-12-27T03:08:00.0",
+    "activityLevel": 1.326970645649829
+   },
+   {
+    "startGMT": "2026-12-27T03:08:00.0",
+    "endGMT": "2026-12-27T03:09:00.0",
+    "activityLevel": 1.1822442258820214
+   },
+   {
+    "startGMT": "2026-12-27T03:09:00.0",
+    "endGMT": "2026-12-27T03:10:00.0",
+    "activityLevel": 1.0658034651731454
+   },
+   {
+    "startGMT": "2026-12-27T03:10:00.0",
+    "endGMT": "2026-12-27T03:11:00.0",
+    "activityLevel": 0.9759528844534106
+   },
+   {
+    "startGMT": "2026-12-27T03:11:00.0",
+    "endGMT": "2026-12-27T03:12:00.0",
+    "activityLevel": 0.9078152009751677
+   },
+   {
+    "startGMT": "2026-12-27T03:12:00.0",
+    "endGMT": "2026-12-27T03:13:00.0",
+    "activityLevel": 0.8543475290737254
+   },
+   {
+    "startGMT": "2026-12-27T03:13:00.0",
+    "endGMT": "2026-12-27T03:14:00.0",
+    "activityLevel": 0.8080192749457058
+   },
+   {
+    "startGMT": "2026-12-27T03:14:00.0",
+    "endGMT": "2026-12-27T03:15:00.0",
+    "activityLevel": 0.7618673854391956
+   },
+   {
+    "startGMT": "2026-12-27T03:15:00.0",
+    "endGMT": "2026-12-27T03:16:00.0",
+    "activityLevel": 0.7017127276207785
+   },
+   {
+    "startGMT": "2026-12-27T03:16:00.0",
+    "endGMT": "2026-12-27T03:17:00.0",
+    "activityLevel": 0.6363058830537479
+   },
+   {
+    "startGMT": "2026-12-27T03:17:00.0",
+    "endGMT": "2026-12-27T03:18:00.0",
+    "activityLevel": 0.5680428009730394
+   },
+   {
+    "startGMT": "2026-12-27T03:18:00.0",
+    "endGMT": "2026-12-27T03:19:00.0",
+    "activityLevel": 0.49963389667983094
+   },
+   {
+    "startGMT": "2026-12-27T03:19:00.0",
+    "endGMT": "2026-12-27T03:20:00.0",
+    "activityLevel": 0.4341199353139314
+   },
+   {
+    "startGMT": "2026-12-27T03:20:00.0",
+    "endGMT": "2026-12-27T03:21:00.0",
+    "activityLevel": 0.38014886412366933
+   },
+   {
+    "startGMT": "2026-12-27T03:21:00.0",
+    "endGMT": "2026-12-27T03:22:00.0",
+    "activityLevel": 0.3304435168459445
+   },
+   {
+    "startGMT": "2026-12-27T03:22:00.0",
+    "endGMT": "2026-12-27T03:23:00.0",
+    "activityLevel": 0.29225885828172254
+   },
+   {
+    "startGMT": "2026-12-27T03:23:00.0",
+    "endGMT": "2026-12-27T03:24:00.0",
+    "activityLevel": 0.2683196270340897
+   },
+   {
+    "startGMT": "2026-12-27T03:24:00.0",
+    "endGMT": "2026-12-27T03:25:00.0",
+    "activityLevel": 0.2662113495950088
+   },
+   {
+    "startGMT": "2026-12-27T03:25:00.0",
+    "endGMT": "2026-12-27T03:26:00.0",
+    "activityLevel": 0.2660760459385681
+   },
+   {
+    "startGMT": "2026-12-27T03:26:00.0",
+    "endGMT": "2026-12-27T03:27:00.0",
+    "activityLevel": 0.2703226711989396
+   },
+   {
+    "startGMT": "2026-12-27T03:27:00.0",
+    "endGMT": "2026-12-27T03:28:00.0",
+    "activityLevel": 0.28281935595538366
+   },
+   {
+    "startGMT": "2026-12-27T03:28:00.0",
+    "endGMT": "2026-12-27T03:29:00.0",
+    "activityLevel": 0.28520752502874813
+   },
+   {
+    "startGMT": "2026-12-27T03:29:00.0",
+    "endGMT": "2026-12-27T03:30:00.0",
+    "activityLevel": 0.28281935595538366
+   },
+   {
+    "startGMT": "2026-12-27T03:30:00.0",
+    "endGMT": "2026-12-27T03:31:00.0",
+    "activityLevel": 0.275732630261712
+   },
+   {
+    "startGMT": "2026-12-27T03:31:00.0",
+    "endGMT": "2026-12-27T03:32:00.0",
+    "activityLevel": 0.2641773234043736
+   },
+   {
+    "startGMT": "2026-12-27T03:32:00.0",
+    "endGMT": "2026-12-27T03:33:00.0",
+    "activityLevel": 0.2485255967741351
+   },
+   {
+    "startGMT": "2026-12-27T03:33:00.0",
+    "endGMT": "2026-12-27T03:34:00.0",
+    "activityLevel": 0.22927542039784596
+   },
+   {
+    "startGMT": "2026-12-27T03:34:00.0",
+    "endGMT": "2026-12-27T03:35:00.0",
+    "activityLevel": 0.2070281640038089
+   },
+   {
+    "startGMT": "2026-12-27T03:35:00.0",
+    "endGMT": "2026-12-27T03:36:00.0",
+    "activityLevel": 0.1824603172752366
+   },
+   {
+    "startGMT": "2026-12-27T03:36:00.0",
+    "endGMT": "2026-12-27T03:37:00.0",
+    "activityLevel": 0.15628871885999962
+   },
+   {
+    "startGMT": "2026-12-27T03:37:00.0",
+    "endGMT": "2026-12-27T03:38:00.0",
+    "activityLevel": 0.12922619707714067
+   },
+   {
+    "startGMT": "2026-12-27T03:38:00.0",
+    "endGMT": "2026-12-27T03:39:00.0",
+    "activityLevel": 0.10191635728888665
+   },
+   {
+    "startGMT": "2026-12-27T03:39:00.0",
+    "endGMT": "2026-12-27T03:40:00.0",
+    "activityLevel": 0.07480364409575245
+   },
+   {
+    "startGMT": "2026-12-27T03:40:00.0",
+    "endGMT": "2026-12-27T03:41:00.0",
+    "activityLevel": 0.04770615893481679
+   },
+   {
+    "startGMT": "2026-12-27T03:41:00.0",
+    "endGMT": "2026-12-27T03:42:00.0",
+    "activityLevel": 0.01586508762348951
+   },
+   {
+    "startGMT": "2026-12-27T03:42:00.0",
+    "endGMT": "2026-12-27T03:43:00.0",
+    "activityLevel": 0.027175985846478505
+   },
+   {
+    "startGMT": "2026-12-27T03:43:00.0",
+    "endGMT": "2026-12-27T03:44:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:44:00.0",
+    "endGMT": "2026-12-27T03:45:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:45:00.0",
+    "endGMT": "2026-12-27T03:46:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:46:00.0",
+    "endGMT": "2026-12-27T03:47:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:47:00.0",
+    "endGMT": "2026-12-27T03:48:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:48:00.0",
+    "endGMT": "2026-12-27T03:49:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:49:00.0",
+    "endGMT": "2026-12-27T03:50:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:50:00.0",
+    "endGMT": "2026-12-27T03:51:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:51:00.0",
+    "endGMT": "2026-12-27T03:52:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:52:00.0",
+    "endGMT": "2026-12-27T03:53:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:53:00.0",
+    "endGMT": "2026-12-27T03:54:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:54:00.0",
+    "endGMT": "2026-12-27T03:55:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:55:00.0",
+    "endGMT": "2026-12-27T03:56:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:56:00.0",
+    "endGMT": "2026-12-27T03:57:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:57:00.0",
+    "endGMT": "2026-12-27T03:58:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:58:00.0",
+    "endGMT": "2026-12-27T03:59:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T03:59:00.0",
+    "endGMT": "2026-12-27T04:00:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T04:00:00.0",
+    "endGMT": "2026-12-27T04:01:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T04:01:00.0",
+    "endGMT": "2026-12-27T04:02:00.0",
+    "activityLevel": 0.05435197169295701
+   },
+   {
+    "startGMT": "2026-12-27T04:02:00.0",
+    "endGMT": "2026-12-27T04:03:00.0",
+    "activityLevel": 0.044128593969307475
+   },
+   {
+    "startGMT": "2026-12-27T04:03:00.0",
+    "endGMT": "2026-12-27T04:04:00.0",
+    "activityLevel": 0.10055005928620828
+   },
+   {
+    "startGMT": "2026-12-27T04:04:00.0",
+    "endGMT": "2026-12-27T04:05:00.0",
+    "activityLevel": 0.17744252895310075
+   },
+   {
+    "startGMT": "2026-12-27T04:05:00.0",
+    "endGMT": "2026-12-27T04:06:00.0",
+    "activityLevel": 0.2528440551252095
+   },
+   {
+    "startGMT": "2026-12-27T04:06:00.0",
+    "endGMT": "2026-12-27T04:07:00.0",
+    "activityLevel": 0.3291586480349924
+   },
+   {
+    "startGMT": "2026-12-27T04:07:00.0",
+    "endGMT": "2026-12-27T04:08:00.0",
+    "activityLevel": 0.405588824569514
+   },
+   {
+    "startGMT": "2026-12-27T04:08:00.0",
+    "endGMT": "2026-12-27T04:09:00.0",
+    "activityLevel": 0.48049112800583527
+   },
+   {
+    "startGMT": "2026-12-27T04:09:00.0",
+    "endGMT": "2026-12-27T04:10:00.0",
+    "activityLevel": 0.5519145878520263
+   },
+   {
+    "startGMT": "2026-12-27T04:10:00.0",
+    "endGMT": "2026-12-27T04:11:00.0",
+    "activityLevel": 0.6172300885009252
+   },
+   {
+    "startGMT": "2026-12-27T04:11:00.0",
+    "endGMT": "2026-12-27T04:12:00.0",
+    "activityLevel": 0.6759008280811386
+   },
+   {
+    "startGMT": "2026-12-27T04:12:00.0",
+    "endGMT": "2026-12-27T04:13:00.0",
+    "activityLevel": 0.7271492971995305
+   },
+   {
+    "startGMT": "2026-12-27T04:13:00.0",
+    "endGMT": "2026-12-27T04:14:00.0",
+    "activityLevel": 0.7688589136758981
+   },
+   {
+    "startGMT": "2026-12-27T04:14:00.0",
+    "endGMT": "2026-12-27T04:15:00.0",
+    "activityLevel": 0.8000272589288943
+   },
+   {
+    "startGMT": "2026-12-27T04:15:00.0",
+    "endGMT": "2026-12-27T04:16:00.0",
+    "activityLevel": 0.8200041680614947
+   },
+   {
+    "startGMT": "2026-12-27T04:16:00.0",
+    "endGMT": "2026-12-27T04:17:00.0",
+    "activityLevel": 0.8285204013167617
+   },
+   {
+    "startGMT": "2026-12-27T04:17:00.0",
+    "endGMT": "2026-12-27T04:18:00.0",
+    "activityLevel": 0.8256991080286571
+   },
+   {
+    "startGMT": "2026-12-27T04:18:00.0",
+    "endGMT": "2026-12-27T04:19:00.0",
+    "activityLevel": 0.8120498718918266
+   },
+   {
+    "startGMT": "2026-12-27T04:19:00.0",
+    "endGMT": "2026-12-27T04:20:00.0",
+    "activityLevel": 0.7884455598844812
+   },
+   {
+    "startGMT": "2026-12-27T04:20:00.0",
+    "endGMT": "2026-12-27T04:21:00.0",
+    "activityLevel": 0.7560826365237764
+   },
+   {
+    "startGMT": "2026-12-27T04:21:00.0",
+    "endGMT": "2026-12-27T04:22:00.0",
+    "activityLevel": 0.7164259534736489
+   },
+   {
+    "startGMT": "2026-12-27T04:22:00.0",
+    "endGMT": "2026-12-27T04:23:00.0",
+    "activityLevel": 0.6711392209340868
+   },
+   {
+    "startGMT": "2026-12-27T04:23:00.0",
+    "endGMT": "2026-12-27T04:24:00.0",
+    "activityLevel": 0.6220024080229755
+   },
+   {
+    "startGMT": "2026-12-27T04:24:00.0",
+    "endGMT": "2026-12-27T04:25:00.0",
+    "activityLevel": 0.5708173219618707
+   },
+   {
+    "startGMT": "2026-12-27T04:25:00.0",
+    "endGMT": "2026-12-27T04:26:00.0",
+    "activityLevel": 0.5193029327976745
+   },
+   {
+    "startGMT": "2026-12-27T04:26:00.0",
+    "endGMT": "2026-12-27T04:27:00.0",
+    "activityLevel": 0.46898335546820846
+   },
+   {
+    "startGMT": "2026-12-27T04:27:00.0",
+    "endGMT": "2026-12-27T04:28:00.0",
+    "activityLevel": 0.4210748065052254
+   },
+   {
+    "startGMT": "2026-12-27T04:28:00.0",
+    "endGMT": "2026-12-27T04:29:00.0",
+    "activityLevel": 0.37638403908175894
+   },
+   {
+    "startGMT": "2026-12-27T04:29:00.0",
+    "endGMT": "2026-12-27T04:30:00.0",
+    "activityLevel": 0.3352385088930581
+   },
+   {
+    "startGMT": "2026-12-27T04:30:00.0",
+    "endGMT": "2026-12-27T04:31:00.0",
+    "activityLevel": 0.30409495599645353
+   },
+   {
+    "startGMT": "2026-12-27T04:31:00.0",
+    "endGMT": "2026-12-27T04:32:00.0",
+    "activityLevel": 0.27595729392601315
+   },
+   {
+    "startGMT": "2026-12-27T04:32:00.0",
+    "endGMT": "2026-12-27T04:33:00.0",
+    "activityLevel": 0.24024556400291763
+   },
+   {
+    "startGMT": "2026-12-27T04:33:00.0",
+    "endGMT": "2026-12-27T04:34:00.0",
+    "activityLevel": 0.202794412284757
+   },
+   {
+    "startGMT": "2026-12-27T04:34:00.0",
+    "endGMT": "2026-12-27T04:35:00.0",
+    "activityLevel": 0.1645793240174962
+   },
+   {
+    "startGMT": "2026-12-27T04:35:00.0",
+    "endGMT": "2026-12-27T04:36:00.0",
+    "activityLevel": 0.12642202756260476
+   },
+   {
+    "startGMT": "2026-12-27T04:36:00.0",
+    "endGMT": "2026-12-27T04:37:00.0",
+    "activityLevel": 0.08872126447655038
+   },
+   {
+    "startGMT": "2026-12-27T04:37:00.0",
+    "endGMT": "2026-12-27T04:38:00.0",
+    "activityLevel": 0.05027502964310414
+   },
+   {
+    "startGMT": "2026-12-27T04:38:00.0",
+    "endGMT": "2026-12-27T04:39:00.0",
+    "activityLevel": 0.022064296984653738
+   },
+   {
+    "startGMT": "2026-12-27T04:39:00.0",
+    "endGMT": "2026-12-27T04:40:00.0",
+    "activityLevel": 0.0607673517082981
+   },
+   {
+    "startGMT": "2026-12-27T04:40:00.0",
+    "endGMT": "2026-12-27T04:41:00.0",
+    "activityLevel": 0.044128593969307475
+   },
+   {
+    "startGMT": "2026-12-27T04:41:00.0",
+    "endGMT": "2026-12-27T04:42:00.0",
+    "activityLevel": 0.10055005928620828
+   },
+   {
+    "startGMT": "2026-12-27T04:42:00.0",
+    "endGMT": "2026-12-27T04:43:00.0",
+    "activityLevel": 0.17744252895310075
+   },
+   {
+    "startGMT": "2026-12-27T04:43:00.0",
+    "endGMT": "2026-12-27T04:44:00.0",
+    "activityLevel": 0.2528440551252095
+   },
+   {
+    "startGMT": "2026-12-27T04:44:00.0",
+    "endGMT": "2026-12-27T04:45:00.0",
+    "activityLevel": 0.3291586480349924
+   },
+   {
+    "startGMT": "2026-12-27T04:45:00.0",
+    "endGMT": "2026-12-27T04:46:00.0",
+    "activityLevel": 0.405588824569514
+   },
+   {
+    "startGMT": "2026-12-27T04:46:00.0",
+    "endGMT": "2026-12-27T04:47:00.0",
+    "activityLevel": 0.48049112800583527
+   },
+   {
+    "startGMT": "2026-12-27T04:47:00.0",
+    "endGMT": "2026-12-27T04:48:00.0",
+    "activityLevel": 0.5519145878520263
+   },
+   {
+    "startGMT": "2026-12-27T04:48:00.0",
+    "endGMT": "2026-12-27T04:49:00.0",
+    "activityLevel": 0.6178280637504159
+   },
+   {
+    "startGMT": "2026-12-27T04:49:00.0",
+    "endGMT": "2026-12-27T04:50:00.0",
+    "activityLevel": 0.6762608687497718
+   },
+   {
+    "startGMT": "2026-12-27T04:50:00.0",
+    "endGMT": "2026-12-27T04:51:00.0",
+    "activityLevel": 0.7254092099030423
+   },
+   {
+    "startGMT": "2026-12-27T04:51:00.0",
+    "endGMT": "2026-12-27T04:52:00.0",
+    "activityLevel": 0.7637228334733511
+   },
+   {
+    "startGMT": "2026-12-27T04:52:00.0",
+    "endGMT": "2026-12-27T04:53:00.0",
+    "activityLevel": 0.7899753704871058
+   },
+   {
+    "startGMT": "2026-12-27T04:53:00.0",
+    "endGMT": "2026-12-27T04:54:00.0",
+    "activityLevel": 0.7996325456672858
+   },
+   {
+    "startGMT": "2026-12-27T04:54:00.0",
+    "endGMT": "2026-12-27T04:55:00.0",
+    "activityLevel": 0.8045707487763746
+   },
+   {
+    "startGMT": "2026-12-27T04:55:00.0",
+    "endGMT": "2026-12-27T04:56:00.0",
+    "activityLevel": 0.7995711162566091
+   },
+   {
+    "startGMT": "2026-12-27T04:56:00.0",
+    "endGMT": "2026-12-27T04:57:00.0",
+    "activityLevel": 0.7912584375050215
+   },
+   {
+    "startGMT": "2026-12-27T04:57:00.0",
+    "endGMT": "2026-12-27T04:58:00.0",
+    "activityLevel": 0.7870351880944739
+   },
+   {
+    "startGMT": "2026-12-27T04:58:00.0",
+    "endGMT": "2026-12-27T04:59:00.0",
+    "activityLevel": 0.7889295873344009
+   },
+   {
+    "startGMT": "2026-12-27T04:59:00.0",
+    "endGMT": "2026-12-27T05:00:00.0",
+    "activityLevel": 0.8006565691436923
+   },
+   {
+    "startGMT": "2026-12-27T05:00:00.0",
+    "endGMT": "2026-12-27T05:01:00.0",
+    "activityLevel": 0.8241900672184396
+   },
+   {
+    "startGMT": "2026-12-27T05:01:00.0",
+    "endGMT": "2026-12-27T05:02:00.0",
+    "activityLevel": 0.8592201721528098
+   },
+   {
+    "startGMT": "2026-12-27T05:02:00.0",
+    "endGMT": "2026-12-27T05:03:00.0",
+    "activityLevel": 0.9032783435336375
+   },
+   {
+    "startGMT": "2026-12-27T05:03:00.0",
+    "endGMT": "2026-12-27T05:04:00.0",
+    "activityLevel": 0.9524048014765654
+   },
+   {
+    "startGMT": "2026-12-27T05:04:00.0",
+    "endGMT": "2026-12-27T05:05:00.0",
+    "activityLevel": 1.00197749384831
+   },
+   {
+    "startGMT": "2026-12-27T05:05:00.0",
+    "endGMT": "2026-12-27T05:06:00.0",
+    "activityLevel": 1.0473979572310632
+   },
+   {
+    "startGMT": "2026-12-27T05:06:00.0",
+    "endGMT": "2026-12-27T05:07:00.0",
+    "activityLevel": 1.0845382155824477
+   },
+   {
+    "startGMT": "2026-12-27T05:07:00.0",
+    "endGMT": "2026-12-27T05:08:00.0",
+    "activityLevel": 1.1099873387688024
+   },
+   {
+    "startGMT": "2026-12-27T05:08:00.0",
+    "endGMT": "2026-12-27T05:09:00.0",
+    "activityLevel": 1.1229431214329033
+   },
+   {
+    "startGMT": "2026-12-27T05:09:00.0",
+    "endGMT": "2026-12-27T05:10:00.0",
+    "activityLevel": 1.119619734049246
+   },
+   {
+    "startGMT": "2026-12-27T05:10:00.0",
+    "endGMT": "2026-12-27T05:11:00.0",
+    "activityLevel": 1.0971042554620596
+   },
+   {
+    "startGMT": "2026-12-27T05:11:00.0",
+    "endGMT": "2026-12-27T05:12:00.0",
+    "activityLevel": 1.0574407141734992
+   },
+   {
+    "startGMT": "2026-12-27T05:12:00.0",
+    "endGMT": "2026-12-27T05:13:00.0",
+    "activityLevel": 1.0019033454168302
+   },
+   {
+    "startGMT": "2026-12-27T05:13:00.0",
+    "endGMT": "2026-12-27T05:14:00.0",
+    "activityLevel": 0.9306716233514096
+   },
+   {
+    "startGMT": "2026-12-27T05:14:00.0",
+    "endGMT": "2026-12-27T05:15:00.0",
+    "activityLevel": 0.8512753406888044
+   },
+   {
+    "startGMT": "2026-12-27T05:15:00.0",
+    "endGMT": "2026-12-27T05:16:00.0",
+    "activityLevel": 0.7651704396376771
+   },
+   {
+    "startGMT": "2026-12-27T05:16:00.0",
+    "endGMT": "2026-12-27T05:17:00.0",
+    "activityLevel": 0.678851260628828
+   },
+   {
+    "startGMT": "2026-12-27T05:17:00.0",
+    "endGMT": "2026-12-27T05:18:00.0",
+    "activityLevel": 0.5981562741366724
+   },
+   {
+    "startGMT": "2026-12-27T05:18:00.0",
+    "endGMT": "2026-12-27T05:19:00.0",
+    "activityLevel": 0.5251208694538544
+   },
+   {
+    "startGMT": "2026-12-27T05:19:00.0",
+    "endGMT": "2026-12-27T05:20:00.0",
+    "activityLevel": 0.48647470938968657
+   },
+   {
+    "startGMT": "2026-12-27T05:20:00.0",
+    "endGMT": "2026-12-27T05:21:00.0",
+    "activityLevel": 0.4837532682978173
+   },
+   {
+    "startGMT": "2026-12-27T05:21:00.0",
+    "endGMT": "2026-12-27T05:22:00.0",
+    "activityLevel": 0.5159564566836352
+   },
+   {
+    "startGMT": "2026-12-27T05:22:00.0",
+    "endGMT": "2026-12-27T05:23:00.0",
+    "activityLevel": 0.5803158678352368
+   },
+   {
+    "startGMT": "2026-12-27T05:23:00.0",
+    "endGMT": "2026-12-27T05:24:00.0",
+    "activityLevel": 0.649283063833487
+   },
+   {
+    "startGMT": "2026-12-27T05:24:00.0",
+    "endGMT": "2026-12-27T05:25:00.0",
+    "activityLevel": 0.7240034692729677
+   },
+   {
+    "startGMT": "2026-12-27T05:25:00.0",
+    "endGMT": "2026-12-27T05:26:00.0",
+    "activityLevel": 0.7951182584103751
+   },
+   {
+    "startGMT": "2026-12-27T05:26:00.0",
+    "endGMT": "2026-12-27T05:27:00.0",
+    "activityLevel": 0.8559334647853623
+   },
+   {
+    "startGMT": "2026-12-27T05:27:00.0",
+    "endGMT": "2026-12-27T05:28:00.0",
+    "activityLevel": 0.9049781340370042
+   },
+   {
+    "startGMT": "2026-12-27T05:28:00.0",
+    "endGMT": "2026-12-27T05:29:00.0",
+    "activityLevel": 0.9460763830430469
+   },
+   {
+    "startGMT": "2026-12-27T05:29:00.0",
+    "endGMT": "2026-12-27T05:30:00.0",
+    "activityLevel": 0.976154722319797
+   },
+   {
+    "startGMT": "2026-12-27T05:30:00.0",
+    "endGMT": "2026-12-27T05:31:00.0",
+    "activityLevel": 0.9933788259716703
+   },
+   {
+    "startGMT": "2026-12-27T05:31:00.0",
+    "endGMT": "2026-12-27T05:32:00.0",
+    "activityLevel": 1.001290726986614
+   },
+   {
+    "startGMT": "2026-12-27T05:32:00.0",
+    "endGMT": "2026-12-27T05:33:00.0",
+    "activityLevel": 1.00384916442973
+   },
+   {
+    "startGMT": "2026-12-27T05:33:00.0",
+    "endGMT": "2026-12-27T05:34:00.0",
+    "activityLevel": 1.0011455565960965
+   },
+   {
+    "startGMT": "2026-12-27T05:34:00.0",
+    "endGMT": "2026-12-27T05:35:00.0",
+    "activityLevel": 0.9940348102323344
+   },
+   {
+    "startGMT": "2026-12-27T05:35:00.0",
+    "endGMT": "2026-12-27T05:36:00.0",
+    "activityLevel": 0.9897865644833537
+   },
+   {
+    "startGMT": "2026-12-27T05:36:00.0",
+    "endGMT": "2026-12-27T05:37:00.0",
+    "activityLevel": 0.9886077735100124
+   },
+   {
+    "startGMT": "2026-12-27T05:37:00.0",
+    "endGMT": "2026-12-27T05:38:00.0",
+    "activityLevel": 0.9931459142253896
+   },
+   {
+    "startGMT": "2026-12-27T05:38:00.0",
+    "endGMT": "2026-12-27T05:39:00.0",
+    "activityLevel": 1.004893395064057
+   },
+   {
+    "startGMT": "2026-12-27T05:39:00.0",
+    "endGMT": "2026-12-27T05:40:00.0",
+    "activityLevel": 1.022897426950467
+   },
+   {
+    "startGMT": "2026-12-27T05:40:00.0",
+    "endGMT": "2026-12-27T05:41:00.0",
+    "activityLevel": 1.0454543495405795
+   },
+   {
+    "startGMT": "2026-12-27T05:41:00.0",
+    "endGMT": "2026-12-27T05:42:00.0",
+    "activityLevel": 1.0699356501306936
+   },
+   {
+    "startGMT": "2026-12-27T05:42:00.0",
+    "endGMT": "2026-12-27T05:43:00.0",
+    "activityLevel": 1.0950503126648095
+   },
+   {
+    "startGMT": "2026-12-27T05:43:00.0",
+    "endGMT": "2026-12-27T05:44:00.0",
+    "activityLevel": 1.1136372709779554
+   },
+   {
+    "startGMT": "2026-12-27T05:44:00.0",
+    "endGMT": "2026-12-27T05:45:00.0",
+    "activityLevel": 1.1251215278492381
+   },
+   {
+    "startGMT": "2026-12-27T05:45:00.0",
+    "endGMT": "2026-12-27T05:46:00.0",
+    "activityLevel": 1.1264903420305605
+   },
+   {
+    "startGMT": "2026-12-27T05:46:00.0",
+    "endGMT": "2026-12-27T05:47:00.0",
+    "activityLevel": 1.1166323522680008
+   },
+   {
+    "startGMT": "2026-12-27T05:47:00.0",
+    "endGMT": "2026-12-27T05:48:00.0",
+    "activityLevel": 1.0982791047802134
+   },
+   {
+    "startGMT": "2026-12-27T05:48:00.0",
+    "endGMT": "2026-12-27T05:49:00.0",
+    "activityLevel": 1.063285973883373
+   },
+   {
+    "startGMT": "2026-12-27T05:49:00.0",
+    "endGMT": "2026-12-27T05:50:00.0",
+    "activityLevel": 1.0139239144299814
+   },
+   {
+    "startGMT": "2026-12-27T05:50:00.0",
+    "endGMT": "2026-12-27T05:51:00.0",
+    "activityLevel": 0.9549899882177666
+   },
+   {
+    "startGMT": "2026-12-27T05:51:00.0",
+    "endGMT": "2026-12-27T05:52:00.0",
+    "activityLevel": 0.8926122089008832
+   },
+   {
+    "startGMT": "2026-12-27T05:52:00.0",
+    "endGMT": "2026-12-27T05:53:00.0",
+    "activityLevel": 0.8293461740162718
+   },
+   {
+    "startGMT": "2026-12-27T05:53:00.0",
+    "endGMT": "2026-12-27T05:54:00.0",
+    "activityLevel": 0.7685498029332654
+   },
+   {
+    "startGMT": "2026-12-27T05:54:00.0",
+    "endGMT": "2026-12-27T05:55:00.0",
+    "activityLevel": 0.7222892165961271
+   },
+   {
+    "startGMT": "2026-12-27T05:55:00.0",
+    "endGMT": "2026-12-27T05:56:00.0",
+    "activityLevel": 0.694320563265595
+   },
+   {
+    "startGMT": "2026-12-27T05:56:00.0",
+    "endGMT": "2026-12-27T05:57:00.0",
+    "activityLevel": 0.6912831905338108
+   },
+   {
+    "startGMT": "2026-12-27T05:57:00.0",
+    "endGMT": "2026-12-27T05:58:00.0",
+    "activityLevel": 0.7065535155623557
+   },
+   {
+    "startGMT": "2026-12-27T05:58:00.0",
+    "endGMT": "2026-12-27T05:59:00.0",
+    "activityLevel": 0.7388014145568373
+   },
+   {
+    "startGMT": "2026-12-27T05:59:00.0",
+    "endGMT": "2026-12-27T06:00:00.0",
+    "activityLevel": 0.7845936494012808
+   },
+   {
+    "startGMT": "2026-12-27T06:00:00.0",
+    "endGMT": "2026-12-27T06:01:00.0",
+    "activityLevel": 0.8340116639641126
+   },
+   {
+    "startGMT": "2026-12-27T06:01:00.0",
+    "endGMT": "2026-12-27T06:02:00.0",
+    "activityLevel": 0.8784671548817065
+   },
+   {
+    "startGMT": "2026-12-27T06:02:00.0",
+    "endGMT": "2026-12-27T06:03:00.0",
+    "activityLevel": 0.9161044075399277
+   },
+   {
+    "startGMT": "2026-12-27T06:03:00.0",
+    "endGMT": "2026-12-27T06:04:00.0",
+    "activityLevel": 0.9459957448939943
+   },
+   {
+    "startGMT": "2026-12-27T06:04:00.0",
+    "endGMT": "2026-12-27T06:05:00.0",
+    "activityLevel": 0.961245172340094
+   },
+   {
+    "startGMT": "2026-12-27T06:05:00.0",
+    "endGMT": "2026-12-27T06:06:00.0",
+    "activityLevel": 0.9630350384766277
+   },
+   {
+    "startGMT": "2026-12-27T06:06:00.0",
+    "endGMT": "2026-12-27T06:07:00.0",
+    "activityLevel": 0.9503787238678252
+   },
+   {
+    "startGMT": "2026-12-27T06:07:00.0",
+    "endGMT": "2026-12-27T06:08:00.0",
+    "activityLevel": 0.9228173444101774
+   },
+   {
+    "startGMT": "2026-12-27T06:08:00.0",
+    "endGMT": "2026-12-27T06:09:00.0",
+    "activityLevel": 0.8816325283326768
+   },
+   {
+    "startGMT": "2026-12-27T06:09:00.0",
+    "endGMT": "2026-12-27T06:10:00.0",
+    "activityLevel": 0.8281457902578241
+   },
+   {
+    "startGMT": "2026-12-27T06:10:00.0",
+    "endGMT": "2026-12-27T06:11:00.0",
+    "activityLevel": 0.7640473447949859
+   },
+   {
+    "startGMT": "2026-12-27T06:11:00.0",
+    "endGMT": "2026-12-27T06:12:00.0",
+    "activityLevel": 0.6913259817915713
+   },
+   {
+    "startGMT": "2026-12-27T06:12:00.0",
+    "endGMT": "2026-12-27T06:13:00.0",
+    "activityLevel": 0.6121855668097019
+   },
+   {
+    "startGMT": "2026-12-27T06:13:00.0",
+    "endGMT": "2026-12-27T06:14:00.0",
+    "activityLevel": 0.5289499582563326
+   },
+   {
+    "startGMT": "2026-12-27T06:14:00.0",
+    "endGMT": "2026-12-27T06:15:00.0",
+    "activityLevel": 0.44395628808800536
+   },
+   {
+    "startGMT": "2026-12-27T06:15:00.0",
+    "endGMT": "2026-12-27T06:16:00.0",
+    "activityLevel": 0.3594308078794471
+   },
+   {
+    "startGMT": "2026-12-27T06:16:00.0",
+    "endGMT": "2026-12-27T06:17:00.0",
+    "activityLevel": 0.27732283437636357
+   },
+   {
+    "startGMT": "2026-12-27T06:17:00.0",
+    "endGMT": "2026-12-27T06:18:00.0",
+    "activityLevel": 0.19899859981023985
+   },
+   {
+    "startGMT": "2026-12-27T06:18:00.0",
+    "endGMT": "2026-12-27T06:19:00.0",
+    "activityLevel": 0.13938509193276016
+   },
+   {
+    "startGMT": "2026-12-27T06:19:00.0",
+    "endGMT": "2026-12-27T06:20:00.0",
+    "activityLevel": 0.09541231786963358
+   },
+   {
+    "startGMT": "2026-12-27T06:20:00.0",
+    "endGMT": "2026-12-27T06:21:00.0",
+    "activityLevel": 0.03173017524697902
+   },
+   {
+    "startGMT": "2026-12-27T06:21:00.0",
+    "endGMT": "2026-12-27T06:22:00.0",
+    "activityLevel": 0.05435197169295701
+   },
+   {
+    "startGMT": "2026-12-27T06:22:00.0",
+    "endGMT": "2026-12-27T06:23:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:23:00.0",
+    "endGMT": "2026-12-27T06:24:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:24:00.0",
+    "endGMT": "2026-12-27T06:25:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:25:00.0",
+    "endGMT": "2026-12-27T06:26:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:26:00.0",
+    "endGMT": "2026-12-27T06:27:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:27:00.0",
+    "endGMT": "2026-12-27T06:28:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:28:00.0",
+    "endGMT": "2026-12-27T06:29:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:29:00.0",
+    "endGMT": "2026-12-27T06:30:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:30:00.0",
+    "endGMT": "2026-12-27T06:31:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:31:00.0",
+    "endGMT": "2026-12-27T06:32:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:32:00.0",
+    "endGMT": "2026-12-27T06:33:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:33:00.0",
+    "endGMT": "2026-12-27T06:34:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:34:00.0",
+    "endGMT": "2026-12-27T06:35:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:35:00.0",
+    "endGMT": "2026-12-27T06:36:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:36:00.0",
+    "endGMT": "2026-12-27T06:37:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:37:00.0",
+    "endGMT": "2026-12-27T06:38:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:38:00.0",
+    "endGMT": "2026-12-27T06:39:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:39:00.0",
+    "endGMT": "2026-12-27T06:40:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:40:00.0",
+    "endGMT": "2026-12-27T06:41:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:41:00.0",
+    "endGMT": "2026-12-27T06:42:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:42:00.0",
+    "endGMT": "2026-12-27T06:43:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:43:00.0",
+    "endGMT": "2026-12-27T06:44:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:44:00.0",
+    "endGMT": "2026-12-27T06:45:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:45:00.0",
+    "endGMT": "2026-12-27T06:46:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:46:00.0",
+    "endGMT": "2026-12-27T06:47:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:47:00.0",
+    "endGMT": "2026-12-27T06:48:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:48:00.0",
+    "endGMT": "2026-12-27T06:49:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:49:00.0",
+    "endGMT": "2026-12-27T06:50:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:50:00.0",
+    "endGMT": "2026-12-27T06:51:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:51:00.0",
+    "endGMT": "2026-12-27T06:52:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T06:52:00.0",
+    "endGMT": "2026-12-27T06:53:00.0",
+    "activityLevel": 0.05435197169295701
+   },
+   {
+    "startGMT": "2026-12-27T06:53:00.0",
+    "endGMT": "2026-12-27T06:54:00.0",
+    "activityLevel": 0.03173017524697902
+   },
+   {
+    "startGMT": "2026-12-27T06:54:00.0",
+    "endGMT": "2026-12-27T06:55:00.0",
+    "activityLevel": 0.09541231786963358
+   },
+   {
+    "startGMT": "2026-12-27T06:55:00.0",
+    "endGMT": "2026-12-27T06:56:00.0",
+    "activityLevel": 0.1496072881915049
+   },
+   {
+    "startGMT": "2026-12-27T06:56:00.0",
+    "endGMT": "2026-12-27T06:57:00.0",
+    "activityLevel": 0.2038327145777733
+   },
+   {
+    "startGMT": "2026-12-27T06:57:00.0",
+    "endGMT": "2026-12-27T06:58:00.0",
+    "activityLevel": 0.25845239415428134
+   },
+   {
+    "startGMT": "2026-12-27T06:58:00.0",
+    "endGMT": "2026-12-27T06:59:00.0",
+    "activityLevel": 0.3078157204313776
+   },
+   {
+    "startGMT": "2026-12-27T06:59:00.0",
+    "endGMT": "2026-12-27T07:00:00.0",
+    "activityLevel": 0.36629752052385506
+   },
+   {
+    "startGMT": "2026-12-27T07:00:00.0",
+    "endGMT": "2026-12-27T07:01:00.0",
+    "activityLevel": 0.4249072288916817
+   },
+   {
+    "startGMT": "2026-12-27T07:01:00.0",
+    "endGMT": "2026-12-27T07:02:00.0",
+    "activityLevel": 0.4823393144607352
+   },
+   {
+    "startGMT": "2026-12-27T07:02:00.0",
+    "endGMT": "2026-12-27T07:03:00.0",
+    "activityLevel": 0.5372221742816504
+   },
+   {
+    "startGMT": "2026-12-27T07:03:00.0",
+    "endGMT": "2026-12-27T07:04:00.0",
+    "activityLevel": 0.5856638421667877
+   },
+   {
+    "startGMT": "2026-12-27T07:04:00.0",
+    "endGMT": "2026-12-27T07:05:00.0",
+    "activityLevel": 0.6323537422440544
+   },
+   {
+    "startGMT": "2026-12-27T07:05:00.0",
+    "endGMT": "2026-12-27T07:06:00.0",
+    "activityLevel": 0.680606006699362
+   },
+   {
+    "startGMT": "2026-12-27T07:06:00.0",
+    "endGMT": "2026-12-27T07:07:00.0",
+    "activityLevel": 0.7268437405498653
+   },
+   {
+    "startGMT": "2026-12-27T07:07:00.0",
+    "endGMT": "2026-12-27T07:08:00.0",
+    "activityLevel": 0.7708087585248808
+   },
+   {
+    "startGMT": "2026-12-27T07:08:00.0",
+    "endGMT": "2026-12-27T07:09:00.0",
+    "activityLevel": 0.8121078980949219
+   },
+   {
+    "startGMT": "2026-12-27T07:09:00.0",
+    "endGMT": "2026-12-27T07:10:00.0",
+    "activityLevel": 0.8501879558218124
+   },
+   {
+    "startGMT": "2026-12-27T07:10:00.0",
+    "endGMT": "2026-12-27T07:11:00.0",
+    "activityLevel": 0.8809865339552154
+   },
+   {
+    "startGMT": "2026-12-27T07:11:00.0",
+    "endGMT": "2026-12-27T07:12:00.0",
+    "activityLevel": 0.9115542072081967
+   },
+   {
+    "startGMT": "2026-12-27T07:12:00.0",
+    "endGMT": "2026-12-27T07:13:00.0",
+    "activityLevel": 0.9480232683314033
+   },
+   {
+    "startGMT": "2026-12-27T07:13:00.0",
+    "endGMT": "2026-12-27T07:14:00.0",
+    "activityLevel": 0.9866178017335446
+   },
+   {
+    "startGMT": "2026-12-27T07:14:00.0",
+    "endGMT": "2026-12-27T07:15:00.0",
+    "activityLevel": 1.0275686557949517
+   },
+   {
+    "startGMT": "2026-12-27T07:15:00.0",
+    "endGMT": "2026-12-27T07:16:00.0",
+    "activityLevel": 1.0704763754373507
+   },
+   {
+    "startGMT": "2026-12-27T07:16:00.0",
+    "endGMT": "2026-12-27T07:17:00.0",
+    "activityLevel": 1.1129776291195579
+   },
+   {
+    "startGMT": "2026-12-27T07:17:00.0",
+    "endGMT": "2026-12-27T07:18:00.0",
+    "activityLevel": 1.1578954824268313
+   },
+   {
+    "startGMT": "2026-12-27T07:18:00.0",
+    "endGMT": "2026-12-27T07:19:00.0",
+    "activityLevel": 1.2017443862475814
+   },
+   {
+    "startGMT": "2026-12-27T07:19:00.0",
+    "endGMT": "2026-12-27T07:20:00.0",
+    "activityLevel": 1.241404928331785
+   },
+   {
+    "startGMT": "2026-12-27T07:20:00.0",
+    "endGMT": "2026-12-27T07:21:00.0",
+    "activityLevel": 1.2787631480735564
+   },
+   {
+    "startGMT": "2026-12-27T07:21:00.0",
+    "endGMT": "2026-12-27T07:22:00.0",
+    "activityLevel": 1.31200394661216
+   },
+   {
+    "startGMT": "2026-12-27T07:22:00.0",
+    "endGMT": "2026-12-27T07:23:00.0",
+    "activityLevel": 1.3362292715410347
+   },
+   {
+    "startGMT": "2026-12-27T07:23:00.0",
+    "endGMT": "2026-12-27T07:24:00.0",
+    "activityLevel": 1.347261788493721
+   },
+   {
+    "startGMT": "2026-12-27T07:24:00.0",
+    "endGMT": "2026-12-27T07:25:00.0",
+    "activityLevel": 1.3414005724745013
+   },
+   {
+    "startGMT": "2026-12-27T07:25:00.0",
+    "endGMT": "2026-12-27T07:26:00.0",
+    "activityLevel": 1.3711534519831368
+   },
+   {
+    "startGMT": "2026-12-27T07:26:00.0",
+    "endGMT": "2026-12-27T07:27:00.0",
+    "activityLevel": 1.423407749533173
+   },
+   {
+    "startGMT": "2026-12-27T07:27:00.0",
+    "endGMT": "2026-12-27T07:28:00.0",
+    "activityLevel": 1.5029650319588237
+   },
+   {
+    "startGMT": "2026-12-27T07:28:00.0",
+    "endGMT": "2026-12-27T07:29:00.0",
+    "activityLevel": 1.6078206605109029
+   },
+   {
+    "startGMT": "2026-12-27T07:29:00.0",
+    "endGMT": "2026-12-27T07:30:00.0",
+    "activityLevel": 1.7353169495519853
+   },
+   {
+    "startGMT": "2026-12-27T07:30:00.0",
+    "endGMT": "2026-12-27T07:31:00.0",
+    "activityLevel": 1.8819703782386938
+   },
+   {
+    "startGMT": "2026-12-27T07:31:00.0",
+    "endGMT": "2026-12-27T07:32:00.0",
+    "activityLevel": 2.0382799184840286
+   },
+   {
+    "startGMT": "2026-12-27T07:32:00.0",
+    "endGMT": "2026-12-27T07:33:00.0",
+    "activityLevel": 2.1958640786524453
+   },
+   {
+    "startGMT": "2026-12-27T07:33:00.0",
+    "endGMT": "2026-12-27T07:34:00.0",
+    "activityLevel": 2.3449054714430893
+   },
+   {
+    "startGMT": "2026-12-27T07:34:00.0",
+    "endGMT": "2026-12-27T07:35:00.0",
+    "activityLevel": 2.4764661758558617
+   },
+   {
+    "startGMT": "2026-12-27T07:35:00.0",
+    "endGMT": "2026-12-27T07:36:00.0",
+    "activityLevel": 2.584158065030003
+   },
+   {
+    "startGMT": "2026-12-27T07:36:00.0",
+    "endGMT": "2026-12-27T07:37:00.0",
+    "activityLevel": 2.661124664898171
+   },
+   {
+    "startGMT": "2026-12-27T07:37:00.0",
+    "endGMT": "2026-12-27T07:38:00.0",
+    "activityLevel": 2.706612621259038
+   },
+   {
+    "startGMT": "2026-12-27T07:38:00.0",
+    "endGMT": "2026-12-27T07:39:00.0",
+    "activityLevel": 2.716503149635462
+   },
+   {
+    "startGMT": "2026-12-27T07:39:00.0",
+    "endGMT": "2026-12-27T07:40:00.0",
+    "activityLevel": 2.691255843045436
+   },
+   {
+    "startGMT": "2026-12-27T07:40:00.0",
+    "endGMT": "2026-12-27T07:41:00.0",
+    "activityLevel": 2.629738785060003
+   },
+   {
+    "startGMT": "2026-12-27T07:41:00.0",
+    "endGMT": "2026-12-27T07:42:00.0",
+    "activityLevel": 2.531632193987107
+   },
+   {
+    "startGMT": "2026-12-27T07:42:00.0",
+    "endGMT": "2026-12-27T07:43:00.0",
+    "activityLevel": 2.404119164679376
+   },
+   {
+    "startGMT": "2026-12-27T07:43:00.0",
+    "endGMT": "2026-12-27T07:44:00.0",
+    "activityLevel": 2.2521218053987493
+   },
+   {
+    "startGMT": "2026-12-27T07:44:00.0",
+    "endGMT": "2026-12-27T07:45:00.0",
+    "activityLevel": 2.082421801641393
+   },
+   {
+    "startGMT": "2026-12-27T07:45:00.0",
+    "endGMT": "2026-12-27T07:46:00.0",
+    "activityLevel": 1.903746992528569
+   },
+   {
+    "startGMT": "2026-12-27T07:46:00.0",
+    "endGMT": "2026-12-27T07:47:00.0",
+    "activityLevel": 1.722220972513075
+   },
+   {
+    "startGMT": "2026-12-27T07:47:00.0",
+    "endGMT": "2026-12-27T07:48:00.0",
+    "activityLevel": 1.5472930524637982
+   },
+   {
+    "startGMT": "2026-12-27T07:48:00.0",
+    "endGMT": "2026-12-27T07:49:00.0",
+    "activityLevel": 1.3888018192009974
+   },
+   {
+    "startGMT": "2026-12-27T07:49:00.0",
+    "endGMT": "2026-12-27T07:50:00.0",
+    "activityLevel": 1.2508704968780793
+   },
+   {
+    "startGMT": "2026-12-27T07:50:00.0",
+    "endGMT": "2026-12-27T07:51:00.0",
+    "activityLevel": 1.1392115498963813
+   },
+   {
+    "startGMT": "2026-12-27T07:51:00.0",
+    "endGMT": "2026-12-27T07:52:00.0",
+    "activityLevel": 1.0546975236943172
+   },
+   {
+    "startGMT": "2026-12-27T07:52:00.0",
+    "endGMT": "2026-12-27T07:53:00.0",
+    "activityLevel": 1.001674914259522
+   },
+   {
+    "startGMT": "2026-12-27T07:53:00.0",
+    "endGMT": "2026-12-27T07:54:00.0",
+    "activityLevel": 0.9881491444829732
+   },
+   {
+    "startGMT": "2026-12-27T07:54:00.0",
+    "endGMT": "2026-12-27T07:55:00.0",
+    "activityLevel": 0.9457372273184497
+   },
+   {
+    "startGMT": "2026-12-27T07:55:00.0",
+    "endGMT": "2026-12-27T07:56:00.0",
+    "activityLevel": 0.8935412906947602
+   },
+   {
+    "startGMT": "2026-12-27T07:56:00.0",
+    "endGMT": "2026-12-27T07:57:00.0",
+    "activityLevel": 0.8345784450988655
+   },
+   {
+    "startGMT": "2026-12-27T07:57:00.0",
+    "endGMT": "2026-12-27T07:58:00.0",
+    "activityLevel": 0.7706253361490082
+   },
+   {
+    "startGMT": "2026-12-27T07:58:00.0",
+    "endGMT": "2026-12-27T07:59:00.0",
+    "activityLevel": 0.7064975688061029
+   },
+   {
+    "startGMT": "2026-12-27T07:59:00.0",
+    "endGMT": "2026-12-27T08:00:00.0",
+    "activityLevel": 0.6384425669897292
+   },
+   {
+    "startGMT": "2026-12-27T08:00:00.0",
+    "endGMT": "2026-12-27T08:01:00.0",
+    "activityLevel": 0.5711123872211817
+   },
+   {
+    "startGMT": "2026-12-27T08:01:00.0",
+    "endGMT": "2026-12-27T08:02:00.0",
+    "activityLevel": 0.5082612031300874
+   },
+   {
+    "startGMT": "2026-12-27T08:02:00.0",
+    "endGMT": "2026-12-27T08:03:00.0",
+    "activityLevel": 0.4515986146146166
+   },
+   {
+    "startGMT": "2026-12-27T08:03:00.0",
+    "endGMT": "2026-12-27T08:04:00.0",
+    "activityLevel": 0.4018497665371326
+   },
+   {
+    "startGMT": "2026-12-27T08:04:00.0",
+    "endGMT": "2026-12-27T08:05:00.0",
+    "activityLevel": 0.36149553882635266
+   },
+   {
+    "startGMT": "2026-12-27T08:05:00.0",
+    "endGMT": "2026-12-27T08:06:00.0",
+    "activityLevel": 0.342893947049501
+   },
+   {
+    "startGMT": "2026-12-27T08:06:00.0",
+    "endGMT": "2026-12-27T08:07:00.0",
+    "activityLevel": 0.31879553725908083
+   },
+   {
+    "startGMT": "2026-12-27T08:07:00.0",
+    "endGMT": "2026-12-27T08:08:00.0",
+    "activityLevel": 0.3011619892011291
+   },
+   {
+    "startGMT": "2026-12-27T08:08:00.0",
+    "endGMT": "2026-12-27T08:09:00.0",
+    "activityLevel": 0.28856449837867443
+   },
+   {
+    "startGMT": "2026-12-27T08:09:00.0",
+    "endGMT": "2026-12-27T08:10:00.0",
+    "activityLevel": 0.28048160676617284
+   },
+   {
+    "startGMT": "2026-12-27T08:10:00.0",
+    "endGMT": "2026-12-27T08:11:00.0",
+    "activityLevel": 0.2831547317000636
+   },
+   {
+    "startGMT": "2026-12-27T08:11:00.0",
+    "endGMT": "2026-12-27T08:12:00.0",
+    "activityLevel": 0.2801149447333362
+   },
+   {
+    "startGMT": "2026-12-27T08:12:00.0",
+    "endGMT": "2026-12-27T08:13:00.0",
+    "activityLevel": 0.27747681352053366
+   },
+   {
+    "startGMT": "2026-12-27T08:13:00.0",
+    "endGMT": "2026-12-27T08:14:00.0",
+    "activityLevel": 0.27595729392601315
+   },
+   {
+    "startGMT": "2026-12-27T08:14:00.0",
+    "endGMT": "2026-12-27T08:15:00.0",
+    "activityLevel": 0.26503613794564695
+   },
+   {
+    "startGMT": "2026-12-27T08:15:00.0",
+    "endGMT": "2026-12-27T08:16:00.0",
+    "activityLevel": 0.28108182097730366
+   },
+   {
+    "startGMT": "2026-12-27T08:16:00.0",
+    "endGMT": "2026-12-27T08:17:00.0",
+    "activityLevel": 0.31092025193845446
+   },
+   {
+    "startGMT": "2026-12-27T08:17:00.0",
+    "endGMT": "2026-12-27T08:18:00.0",
+    "activityLevel": 0.35347034309000663
+   },
+   {
+    "startGMT": "2026-12-27T08:18:00.0",
+    "endGMT": "2026-12-27T08:19:00.0",
+    "activityLevel": 0.40220079910216733
+   },
+   {
+    "startGMT": "2026-12-27T08:19:00.0",
+    "endGMT": "2026-12-27T08:20:00.0",
+    "activityLevel": 0.46250471671733684
+   },
+   {
+    "startGMT": "2026-12-27T08:20:00.0",
+    "endGMT": "2026-12-27T08:21:00.0",
+    "activityLevel": 0.5358308099614887
+   },
+   {
+    "startGMT": "2026-12-27T08:21:00.0",
+    "endGMT": "2026-12-27T08:22:00.0",
+    "activityLevel": 0.6140588278161971
+   },
+   {
+    "startGMT": "2026-12-27T08:22:00.0",
+    "endGMT": "2026-12-27T08:23:00.0",
+    "activityLevel": 0.6948696893155623
+   },
+   {
+    "startGMT": "2026-12-27T08:23:00.0",
+    "endGMT": "2026-12-27T08:24:00.0",
+    "activityLevel": 0.7737395045919492
+   },
+   {
+    "startGMT": "2026-12-27T08:24:00.0",
+    "endGMT": "2026-12-27T08:25:00.0",
+    "activityLevel": 0.8487561751664255
+   },
+   {
+    "startGMT": "2026-12-27T08:25:00.0",
+    "endGMT": "2026-12-27T08:26:00.0",
+    "activityLevel": 0.9174727288043613
+   },
+   {
+    "startGMT": "2026-12-27T08:26:00.0",
+    "endGMT": "2026-12-27T08:27:00.0",
+    "activityLevel": 0.9775981997236881
+   },
+   {
+    "startGMT": "2026-12-27T08:27:00.0",
+    "endGMT": "2026-12-27T08:28:00.0",
+    "activityLevel": 1.0256429455395284
+   },
+   {
+    "startGMT": "2026-12-27T08:28:00.0",
+    "endGMT": "2026-12-27T08:29:00.0",
+    "activityLevel": 1.064663509720556
+   },
+   {
+    "startGMT": "2026-12-27T08:29:00.0",
+    "endGMT": "2026-12-27T08:30:00.0",
+    "activityLevel": 1.0917489395683313
+   },
+   {
+    "startGMT": "2026-12-27T08:30:00.0",
+    "endGMT": "2026-12-27T08:31:00.0",
+    "activityLevel": 1.1064672241236755
+   },
+   {
+    "startGMT": "2026-12-27T08:31:00.0",
+    "endGMT": "2026-12-27T08:32:00.0",
+    "activityLevel": 1.108838000921316
+   },
+   {
+    "startGMT": "2026-12-27T08:32:00.0",
+    "endGMT": "2026-12-27T08:33:00.0",
+    "activityLevel": 1.0993242367036589
+   },
+   {
+    "startGMT": "2026-12-27T08:33:00.0",
+    "endGMT": "2026-12-27T08:34:00.0",
+    "activityLevel": 1.078802384364227
+   },
+   {
+    "startGMT": "2026-12-27T08:34:00.0",
+    "endGMT": "2026-12-27T08:35:00.0",
+    "activityLevel": 1.0485108043394384
+   },
+   {
+    "startGMT": "2026-12-27T08:35:00.0",
+    "endGMT": "2026-12-27T08:36:00.0",
+    "activityLevel": 1.0104698650495005
+   },
+   {
+    "startGMT": "2026-12-27T08:36:00.0",
+    "endGMT": "2026-12-27T08:37:00.0",
+    "activityLevel": 0.9653479707078645
+   },
+   {
+    "startGMT": "2026-12-27T08:37:00.0",
+    "endGMT": "2026-12-27T08:38:00.0",
+    "activityLevel": 0.9154146228338916
+   },
+   {
+    "startGMT": "2026-12-27T08:38:00.0",
+    "endGMT": "2026-12-27T08:39:00.0",
+    "activityLevel": 0.8625344632107589
+   },
+   {
+    "startGMT": "2026-12-27T08:39:00.0",
+    "endGMT": "2026-12-27T08:40:00.0",
+    "activityLevel": 0.8065569976022525
+   },
+   {
+    "startGMT": "2026-12-27T08:40:00.0",
+    "endGMT": "2026-12-27T08:41:00.0",
+    "activityLevel": 0.7550051002000635
+   },
+   {
+    "startGMT": "2026-12-27T08:41:00.0",
+    "endGMT": "2026-12-27T08:42:00.0",
+    "activityLevel": 0.7078084079688797
+   },
+   {
+    "startGMT": "2026-12-27T08:42:00.0",
+    "endGMT": "2026-12-27T08:43:00.0",
+    "activityLevel": 0.6669082658165874
+   },
+   {
+    "startGMT": "2026-12-27T08:43:00.0",
+    "endGMT": "2026-12-27T08:44:00.0",
+    "activityLevel": 0.6399936134903785
+   },
+   {
+    "startGMT": "2026-12-27T08:44:00.0",
+    "endGMT": "2026-12-27T08:45:00.0",
+    "activityLevel": 0.5746093757494356
+   },
+   {
+    "startGMT": "2026-12-27T08:45:00.0",
+    "endGMT": "2026-12-27T08:46:00.0",
+    "activityLevel": 0.6090843310585851
+   },
+   {
+    "startGMT": "2026-12-27T08:46:00.0",
+    "endGMT": "2026-12-27T08:47:00.0",
+    "activityLevel": 0.6979575751645253
+   },
+   {
+    "startGMT": "2026-12-27T08:47:00.0",
+    "endGMT": "2026-12-27T08:48:00.0",
+    "activityLevel": 0.835493027846222
+   },
+   {
+    "startGMT": "2026-12-27T08:48:00.0",
+    "endGMT": "2026-12-27T08:49:00.0",
+    "activityLevel": 1.0026196760499706
+   },
+   {
+    "startGMT": "2026-12-27T08:49:00.0",
+    "endGMT": "2026-12-27T08:50:00.0",
+    "activityLevel": 1.1880990916076537
+   },
+   {
+    "startGMT": "2026-12-27T08:50:00.0",
+    "endGMT": "2026-12-27T08:51:00.0",
+    "activityLevel": 1.3843362754726989
+   },
+   {
+    "startGMT": "2026-12-27T08:51:00.0",
+    "endGMT": "2026-12-27T08:52:00.0",
+    "activityLevel": 1.5829950535941024
+   },
+   {
+    "startGMT": "2026-12-27T08:52:00.0",
+    "endGMT": "2026-12-27T08:53:00.0",
+    "activityLevel": 1.7774847982295487
+   },
+   {
+    "startGMT": "2026-12-27T08:53:00.0",
+    "endGMT": "2026-12-27T08:54:00.0",
+    "activityLevel": 1.9592371178348535
+   },
+   {
+    "startGMT": "2026-12-27T08:54:00.0",
+    "endGMT": "2026-12-27T08:55:00.0",
+    "activityLevel": 2.1218728970853262
+   },
+   {
+    "startGMT": "2026-12-27T08:55:00.0",
+    "endGMT": "2026-12-27T08:56:00.0",
+    "activityLevel": 2.259685050415081
+   },
+   {
+    "startGMT": "2026-12-27T08:56:00.0",
+    "endGMT": "2026-12-27T08:57:00.0",
+    "activityLevel": 2.3694609677595317
+   },
+   {
+    "startGMT": "2026-12-27T08:57:00.0",
+    "endGMT": "2026-12-27T08:58:00.0",
+    "activityLevel": 2.4450192859820596
+   },
+   {
+    "startGMT": "2026-12-27T08:58:00.0",
+    "endGMT": "2026-12-27T08:59:00.0",
+    "activityLevel": 2.486328391455629
+   },
+   {
+    "startGMT": "2026-12-27T08:59:00.0",
+    "endGMT": "2026-12-27T09:00:00.0",
+    "activityLevel": 2.493797180572539
+   },
+   {
+    "startGMT": "2026-12-27T09:00:00.0",
+    "endGMT": "2026-12-27T09:01:00.0",
+    "activityLevel": 2.4673420104660115
+   },
+   {
+    "startGMT": "2026-12-27T09:01:00.0",
+    "endGMT": "2026-12-27T09:02:00.0",
+    "activityLevel": 2.4089164923436828
+   },
+   {
+    "startGMT": "2026-12-27T09:02:00.0",
+    "endGMT": "2026-12-27T09:03:00.0",
+    "activityLevel": 2.3216343586442236
+   },
+   {
+    "startGMT": "2026-12-27T09:03:00.0",
+    "endGMT": "2026-12-27T09:04:00.0",
+    "activityLevel": 2.2083219879392977
+   },
+   {
+    "startGMT": "2026-12-27T09:04:00.0",
+    "endGMT": "2026-12-27T09:05:00.0",
+    "activityLevel": 2.077111087421751
+   },
+   {
+    "startGMT": "2026-12-27T09:05:00.0",
+    "endGMT": "2026-12-27T09:06:00.0",
+    "activityLevel": 1.9362481015025983
+   },
+   {
+    "startGMT": "2026-12-27T09:06:00.0",
+    "endGMT": "2026-12-27T09:07:00.0",
+    "activityLevel": 1.7975114379938837
+   },
+   {
+    "startGMT": "2026-12-27T09:07:00.0",
+    "endGMT": "2026-12-27T09:08:00.0",
+    "activityLevel": 1.6690817631467902
+   },
+   {
+    "startGMT": "2026-12-27T09:08:00.0",
+    "endGMT": "2026-12-27T09:09:00.0",
+    "activityLevel": 1.5621636499137028
+   },
+   {
+    "startGMT": "2026-12-27T09:09:00.0",
+    "endGMT": "2026-12-27T09:10:00.0",
+    "activityLevel": 1.4821511275047359
+   },
+   {
+    "startGMT": "2026-12-27T09:10:00.0",
+    "endGMT": "2026-12-27T09:11:00.0",
+    "activityLevel": 1.4344427521592007
+   },
+   {
+    "startGMT": "2026-12-27T09:11:00.0",
+    "endGMT": "2026-12-27T09:12:00.0",
+    "activityLevel": 1.4171254119724401
+   },
+   {
+    "startGMT": "2026-12-27T09:12:00.0",
+    "endGMT": "2026-12-27T09:13:00.0",
+    "activityLevel": 1.4275241035306685
+   },
+   {
+    "startGMT": "2026-12-27T09:13:00.0",
+    "endGMT": "2026-12-27T09:14:00.0",
+    "activityLevel": 1.4767886748577035
+   },
+   {
+    "startGMT": "2026-12-27T09:14:00.0",
+    "endGMT": "2026-12-27T09:15:00.0",
+    "activityLevel": 1.5069930931885087
+   },
+   {
+    "startGMT": "2026-12-27T09:15:00.0",
+    "endGMT": "2026-12-27T09:16:00.0",
+    "activityLevel": 1.531447778875387
+   },
+   {
+    "startGMT": "2026-12-27T09:16:00.0",
+    "endGMT": "2026-12-27T09:17:00.0",
+    "activityLevel": 1.545149783098541
+   },
+   {
+    "startGMT": "2026-12-27T09:17:00.0",
+    "endGMT": "2026-12-27T09:18:00.0",
+    "activityLevel": 1.5530231649356412
+   },
+   {
+    "startGMT": "2026-12-27T09:18:00.0",
+    "endGMT": "2026-12-27T09:19:00.0",
+    "activityLevel": 1.5496035454673225
+   },
+   {
+    "startGMT": "2026-12-27T09:19:00.0",
+    "endGMT": "2026-12-27T09:20:00.0",
+    "activityLevel": 1.534073233547962
+   },
+   {
+    "startGMT": "2026-12-27T09:20:00.0",
+    "endGMT": "2026-12-27T09:21:00.0",
+    "activityLevel": 1.5066193089183744
+   },
+   {
+    "startGMT": "2026-12-27T09:21:00.0",
+    "endGMT": "2026-12-27T09:22:00.0",
+    "activityLevel": 1.4669496831947255
+   },
+   {
+    "startGMT": "2026-12-27T09:22:00.0",
+    "endGMT": "2026-12-27T09:23:00.0",
+    "activityLevel": 1.4183527593579253
+   },
+   {
+    "startGMT": "2026-12-27T09:23:00.0",
+    "endGMT": "2026-12-27T09:24:00.0",
+    "activityLevel": 1.3633554929697713
+   },
+   {
+    "startGMT": "2026-12-27T09:24:00.0",
+    "endGMT": "2026-12-27T09:25:00.0",
+    "activityLevel": 1.3048754439092844
+   },
+   {
+    "startGMT": "2026-12-27T09:25:00.0",
+    "endGMT": "2026-12-27T09:26:00.0",
+    "activityLevel": 1.244424556743479
+   },
+   {
+    "startGMT": "2026-12-27T09:26:00.0",
+    "endGMT": "2026-12-27T09:27:00.0",
+    "activityLevel": 1.1834454986266398
+   },
+   {
+    "startGMT": "2026-12-27T09:27:00.0",
+    "endGMT": "2026-12-27T09:28:00.0",
+    "activityLevel": 1.1272252099102433
+   },
+   {
+    "startGMT": "2026-12-27T09:28:00.0",
+    "endGMT": "2026-12-27T09:29:00.0",
+    "activityLevel": 1.0812320016028623
+   },
+   {
+    "startGMT": "2026-12-27T09:29:00.0",
+    "endGMT": "2026-12-27T09:30:00.0",
+    "activityLevel": 1.04689691432408
+   },
+   {
+    "startGMT": "2026-12-27T09:30:00.0",
+    "endGMT": "2026-12-27T09:31:00.0",
+    "activityLevel": 1.0265773594268968
+   },
+   {
+    "startGMT": "2026-12-27T09:31:00.0",
+    "endGMT": "2026-12-27T09:32:00.0",
+    "activityLevel": 1.019502818585573
+   },
+   {
+    "startGMT": "2026-12-27T09:32:00.0",
+    "endGMT": "2026-12-27T09:33:00.0",
+    "activityLevel": 1.0332045607188365
+   },
+   {
+    "startGMT": "2026-12-27T09:33:00.0",
+    "endGMT": "2026-12-27T09:34:00.0",
+    "activityLevel": 1.058754270410497
+   },
+   {
+    "startGMT": "2026-12-27T09:34:00.0",
+    "endGMT": "2026-12-27T09:35:00.0",
+    "activityLevel": 1.0920252667898118
+   },
+   {
+    "startGMT": "2026-12-27T09:35:00.0",
+    "endGMT": "2026-12-27T09:36:00.0",
+    "activityLevel": 1.1256359673395018
+   },
+   {
+    "startGMT": "2026-12-27T09:36:00.0",
+    "endGMT": "2026-12-27T09:37:00.0",
+    "activityLevel": 1.16048386091957
+   },
+   {
+    "startGMT": "2026-12-27T09:37:00.0",
+    "endGMT": "2026-12-27T09:38:00.0",
+    "activityLevel": 1.1939762759948827
+   },
+   {
+    "startGMT": "2026-12-27T09:38:00.0",
+    "endGMT": "2026-12-27T09:39:00.0",
+    "activityLevel": 1.2231632415267604
+   },
+   {
+    "startGMT": "2026-12-27T09:39:00.0",
+    "endGMT": "2026-12-27T09:40:00.0",
+    "activityLevel": 1.2450726717653393
+   },
+   {
+    "startGMT": "2026-12-27T09:40:00.0",
+    "endGMT": "2026-12-27T09:41:00.0",
+    "activityLevel": 1.2585727583842978
+   },
+   {
+    "startGMT": "2026-12-27T09:41:00.0",
+    "endGMT": "2026-12-27T09:42:00.0",
+    "activityLevel": 1.2579608634039963
+   },
+   {
+    "startGMT": "2026-12-27T09:42:00.0",
+    "endGMT": "2026-12-27T09:43:00.0",
+    "activityLevel": 1.2419877973363813
+   },
+   {
+    "startGMT": "2026-12-27T09:43:00.0",
+    "endGMT": "2026-12-27T09:44:00.0",
+    "activityLevel": 1.2139520082626447
+   },
+   {
+    "startGMT": "2026-12-27T09:44:00.0",
+    "endGMT": "2026-12-27T09:45:00.0",
+    "activityLevel": 1.1728509849012432
+   },
+   {
+    "startGMT": "2026-12-27T09:45:00.0",
+    "endGMT": "2026-12-27T09:46:00.0",
+    "activityLevel": 1.1235716244265446
+   },
+   {
+    "startGMT": "2026-12-27T09:46:00.0",
+    "endGMT": "2026-12-27T09:47:00.0",
+    "activityLevel": 1.0606214973586912
+   },
+   {
+    "startGMT": "2026-12-27T09:47:00.0",
+    "endGMT": "2026-12-27T09:48:00.0",
+    "activityLevel": 0.9900156555206548
+   },
+   {
+    "startGMT": "2026-12-27T09:48:00.0",
+    "endGMT": "2026-12-27T09:49:00.0",
+    "activityLevel": 0.9157547354835988
+   },
+   {
+    "startGMT": "2026-12-27T09:49:00.0",
+    "endGMT": "2026-12-27T09:50:00.0",
+    "activityLevel": 0.8421588613556471
+   },
+   {
+    "startGMT": "2026-12-27T09:50:00.0",
+    "endGMT": "2026-12-27T09:51:00.0",
+    "activityLevel": 0.7735647015667377
+   },
+   {
+    "startGMT": "2026-12-27T09:51:00.0",
+    "endGMT": "2026-12-27T09:52:00.0",
+    "activityLevel": 0.7138429440583608
+   },
+   {
+    "startGMT": "2026-12-27T09:52:00.0",
+    "endGMT": "2026-12-27T09:53:00.0",
+    "activityLevel": 0.6657316731920031
+   },
+   {
+    "startGMT": "2026-12-27T09:53:00.0",
+    "endGMT": "2026-12-27T09:54:00.0",
+    "activityLevel": 0.6301459483492027
+   },
+   {
+    "startGMT": "2026-12-27T09:54:00.0",
+    "endGMT": "2026-12-27T09:55:00.0",
+    "activityLevel": 0.605819204050872
+   },
+   {
+    "startGMT": "2026-12-27T09:55:00.0",
+    "endGMT": "2026-12-27T09:56:00.0",
+    "activityLevel": 0.5963108705116753
+   },
+   {
+    "startGMT": "2026-12-27T09:56:00.0",
+    "endGMT": "2026-12-27T09:57:00.0",
+    "activityLevel": 0.589708122728619
+   },
+   {
+    "startGMT": "2026-12-27T09:57:00.0",
+    "endGMT": "2026-12-27T09:58:00.0",
+    "activityLevel": 0.5736293775717279
+   },
+   {
+    "startGMT": "2026-12-27T09:58:00.0",
+    "endGMT": "2026-12-27T09:59:00.0",
+    "activityLevel": 0.5523773507172176
+   },
+   {
+    "startGMT": "2026-12-27T09:59:00.0",
+    "endGMT": "2026-12-27T10:00:00.0",
+    "activityLevel": 0.5255516111453603
+   },
+   {
+    "startGMT": "2026-12-27T10:00:00.0",
+    "endGMT": "2026-12-27T10:01:00.0",
+    "activityLevel": 0.4970511935482702
+   },
+   {
+    "startGMT": "2026-12-27T10:01:00.0",
+    "endGMT": "2026-12-27T10:02:00.0",
+    "activityLevel": 0.4585508407956919
+   },
+   {
+    "startGMT": "2026-12-27T10:02:00.0",
+    "endGMT": "2026-12-27T10:03:00.0",
+    "activityLevel": 0.4140563280076178
+   },
+   {
+    "startGMT": "2026-12-27T10:03:00.0",
+    "endGMT": "2026-12-27T10:04:00.0",
+    "activityLevel": 0.3649206345504732
+   },
+   {
+    "startGMT": "2026-12-27T10:04:00.0",
+    "endGMT": "2026-12-27T10:05:00.0",
+    "activityLevel": 0.31257743771999924
+   },
+   {
+    "startGMT": "2026-12-27T10:05:00.0",
+    "endGMT": "2026-12-27T10:06:00.0",
+    "activityLevel": 0.25845239415428134
+   },
+   {
+    "startGMT": "2026-12-27T10:06:00.0",
+    "endGMT": "2026-12-27T10:07:00.0",
+    "activityLevel": 0.2038327145777733
+   },
+   {
+    "startGMT": "2026-12-27T10:07:00.0",
+    "endGMT": "2026-12-27T10:08:00.0",
+    "activityLevel": 0.1496072881915049
+   },
+   {
+    "startGMT": "2026-12-27T10:08:00.0",
+    "endGMT": "2026-12-27T10:09:00.0",
+    "activityLevel": 0.09541231786963358
+   },
+   {
+    "startGMT": "2026-12-27T10:09:00.0",
+    "endGMT": "2026-12-27T10:10:00.0",
+    "activityLevel": 0.03173017524697902
+   },
+   {
+    "startGMT": "2026-12-27T10:10:00.0",
+    "endGMT": "2026-12-27T10:11:00.0",
+    "activityLevel": 0.05435197169295701
+   },
+   {
+    "startGMT": "2026-12-27T10:11:00.0",
+    "endGMT": "2026-12-27T10:12:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T10:12:00.0",
+    "endGMT": "2026-12-27T10:13:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T10:13:00.0",
+    "endGMT": "2026-12-27T10:14:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T10:14:00.0",
+    "endGMT": "2026-12-27T10:15:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T10:15:00.0",
+    "endGMT": "2026-12-27T10:16:00.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T10:16:00.0",
+    "endGMT": "2026-12-27T10:17:00.0",
+    "activityLevel": 0.05435197169295701
+   },
+   {
+    "startGMT": "2026-12-27T10:17:00.0",
+    "endGMT": "2026-12-27T10:18:00.0",
+    "activityLevel": 0.03173017524697902
+   },
+   {
+    "startGMT": "2026-12-27T10:18:00.0",
+    "endGMT": "2026-12-27T10:19:00.0",
+    "activityLevel": 0.09541231786963358
+   },
+   {
+    "startGMT": "2026-12-27T10:19:00.0",
+    "endGMT": "2026-12-27T10:20:00.0",
+    "activityLevel": 0.1496072881915049
+   },
+   {
+    "startGMT": "2026-12-27T10:20:00.0",
+    "endGMT": "2026-12-27T10:21:00.0",
+    "activityLevel": 0.2038327145777733
+   },
+   {
+    "startGMT": "2026-12-27T10:21:00.0",
+    "endGMT": "2026-12-27T10:22:00.0",
+    "activityLevel": 0.24675770786392062
+   },
+   {
+    "startGMT": "2026-12-27T10:22:00.0",
+    "endGMT": "2026-12-27T10:23:00.0",
+    "activityLevel": 0.3157819858921785
+   },
+   {
+    "startGMT": "2026-12-27T10:23:00.0",
+    "endGMT": "2026-12-27T10:24:00.0",
+    "activityLevel": 0.3890682335056821
+   },
+   {
+    "startGMT": "2026-12-27T10:24:00.0",
+    "endGMT": "2026-12-27T10:25:00.0",
+    "activityLevel": 0.46498099329239684
+   },
+   {
+    "startGMT": "2026-12-27T10:25:00.0",
+    "endGMT": "2026-12-27T10:26:00.0",
+    "activityLevel": 0.5361493737801994
+   },
+   {
+    "startGMT": "2026-12-27T10:26:00.0",
+    "endGMT": "2026-12-27T10:27:00.0",
+    "activityLevel": 0.6138081976354698
+   },
+   {
+    "startGMT": "2026-12-27T10:27:00.0",
+    "endGMT": "2026-12-27T10:28:00.0",
+    "activityLevel": 0.7034120917303853
+   },
+   {
+    "startGMT": "2026-12-27T10:28:00.0",
+    "endGMT": "2026-12-27T10:29:00.0",
+    "activityLevel": 0.7958767334004381
+   },
+   {
+    "startGMT": "2026-12-27T10:29:00.0",
+    "endGMT": "2026-12-27T10:30:00.0",
+    "activityLevel": 0.8892090138784559
+   },
+   {
+    "startGMT": "2026-12-27T10:30:00.0",
+    "endGMT": "2026-12-27T10:31:00.0",
+    "activityLevel": 0.9811227791022977
+   },
+   {
+    "startGMT": "2026-12-27T10:31:00.0",
+    "endGMT": "2026-12-27T10:32:00.0",
+    "activityLevel": 1.0677627933356921
+   },
+   {
+    "startGMT": "2026-12-27T10:32:00.0",
+    "endGMT": "2026-12-27T10:33:00.0",
+    "activityLevel": 1.1511652580662797
+   },
+   {
+    "startGMT": "2026-12-27T10:33:00.0",
+    "endGMT": "2026-12-27T10:34:00.0",
+    "activityLevel": 1.2270735246519389
+   },
+   {
+    "startGMT": "2026-12-27T10:34:00.0",
+    "endGMT": "2026-12-27T10:35:00.0",
+    "activityLevel": 1.293352066232198
+   },
+   {
+    "startGMT": "2026-12-27T10:35:00.0",
+    "endGMT": "2026-12-27T10:36:00.0",
+    "activityLevel": 1.3480433349841405
+   },
+   {
+    "startGMT": "2026-12-27T10:36:00.0",
+    "endGMT": "2026-12-27T10:37:00.0",
+    "activityLevel": 1.3883866516315893
+   },
+   {
+    "startGMT": "2026-12-27T10:37:00.0",
+    "endGMT": "2026-12-27T10:38:00.0",
+    "activityLevel": 1.4155201839437248
+   },
+   {
+    "startGMT": "2026-12-27T10:38:00.0",
+    "endGMT": "2026-12-27T10:39:00.0",
+    "activityLevel": 1.4298487120143655
+   },
+   {
+    "startGMT": "2026-12-27T10:39:00.0",
+    "endGMT": "2026-12-27T10:40:00.0",
+    "activityLevel": 1.4336992988118409
+   },
+   {
+    "startGMT": "2026-12-27T10:40:00.0",
+    "endGMT": "2026-12-27T10:41:00.0",
+    "activityLevel": 1.4268948757414486
+   },
+   {
+    "startGMT": "2026-12-27T10:41:00.0",
+    "endGMT": "2026-12-27T10:42:00.0",
+    "activityLevel": 1.4089958018989894
+   },
+   {
+    "startGMT": "2026-12-27T10:42:00.0",
+    "endGMT": "2026-12-27T10:43:00.0",
+    "activityLevel": 1.388958276253989
+   },
+   {
+    "startGMT": "2026-12-27T10:43:00.0",
+    "endGMT": "2026-12-27T10:44:00.0",
+    "activityLevel": 1.3670565004021582
+   },
+   {
+    "startGMT": "2026-12-27T10:44:00.0",
+    "endGMT": "2026-12-27T10:45:00.0",
+    "activityLevel": 1.3462261582264758
+   },
+   {
+    "startGMT": "2026-12-27T10:45:00.0",
+    "endGMT": "2026-12-27T10:46:00.0",
+    "activityLevel": 1.330363127140164
+   },
+   {
+    "startGMT": "2026-12-27T10:46:00.0",
+    "endGMT": "2026-12-27T10:47:00.0",
+    "activityLevel": 1.3154427658167163
+   },
+   {
+    "startGMT": "2026-12-27T10:47:00.0",
+    "endGMT": "2026-12-27T10:48:00.0",
+    "activityLevel": 1.30845956815245
+   },
+   {
+    "startGMT": "2026-12-27T10:48:00.0",
+    "endGMT": "2026-12-27T10:49:00.0",
+    "activityLevel": 1.3119282677368547
+   },
+   {
+    "startGMT": "2026-12-27T10:49:00.0",
+    "endGMT": "2026-12-27T10:50:00.0",
+    "activityLevel": 1.330012316115259
+   },
+   {
+    "startGMT": "2026-12-27T10:50:00.0",
+    "endGMT": "2026-12-27T10:51:00.0",
+    "activityLevel": 1.3616785677034047
+   },
+   {
+    "startGMT": "2026-12-27T10:51:00.0",
+    "endGMT": "2026-12-27T10:52:00.0",
+    "activityLevel": 1.3983051418091603
+   },
+   {
+    "startGMT": "2026-12-27T10:52:00.0",
+    "endGMT": "2026-12-27T10:53:00.0",
+    "activityLevel": 1.4233668994141404
+   },
+   {
+    "startGMT": "2026-12-27T10:53:00.0",
+    "endGMT": "2026-12-27T10:54:00.0",
+    "activityLevel": 1.4848867364797802
+   },
+   {
+    "startGMT": "2026-12-27T10:54:00.0",
+    "endGMT": "2026-12-27T10:55:00.0",
+    "activityLevel": 1.561461512037997
+   },
+   {
+    "startGMT": "2026-12-27T10:55:00.0",
+    "endGMT": "2026-12-27T10:56:00.0",
+    "activityLevel": 1.6921202925709105
+   },
+   {
+    "startGMT": "2026-12-27T10:56:00.0",
+    "endGMT": "2026-12-27T10:57:00.0",
+    "activityLevel": 1.8559757901554783
+   },
+   {
+    "startGMT": "2026-12-27T10:57:00.0",
+    "endGMT": "2026-12-27T10:58:00.0",
+    "activityLevel": 2.052454117179308
+   },
+   {
+    "startGMT": "2026-12-27T10:58:00.0",
+    "endGMT": "2026-12-27T10:59:00.0",
+    "activityLevel": 2.2752164348970116
+   },
+   {
+    "startGMT": "2026-12-27T10:59:00.0",
+    "endGMT": "2026-12-27T11:00:00.0",
+    "activityLevel": 2.515492198720738
+   },
+   {
+    "startGMT": "2026-12-27T11:00:00.0",
+    "endGMT": "2026-12-27T11:01:00.0",
+    "activityLevel": 2.7641001340573492
+   },
+   {
+    "startGMT": "2026-12-27T11:01:00.0",
+    "endGMT": "2026-12-27T11:02:00.0",
+    "activityLevel": 3.0093306810380454
+   },
+   {
+    "startGMT": "2026-12-27T11:02:00.0",
+    "endGMT": "2026-12-27T11:03:00.0",
+    "activityLevel": 3.242354686778126
+   },
+   {
+    "startGMT": "2026-12-27T11:03:00.0",
+    "endGMT": "2026-12-27T11:04:00.0",
+    "activityLevel": 3.454535809864159
+   },
+   {
+    "startGMT": "2026-12-27T11:04:00.0",
+    "endGMT": "2026-12-27T11:05:00.0",
+    "activityLevel": 3.632686126522826
+   },
+   {
+    "startGMT": "2026-12-27T11:05:00.0",
+    "endGMT": "2026-12-27T11:06:00.0",
+    "activityLevel": 3.784714358327577
+   },
+   {
+    "startGMT": "2026-12-27T11:06:00.0",
+    "endGMT": "2026-12-27T11:07:00.0",
+    "activityLevel": 3.9166242724750413
+   },
+   {
+    "startGMT": "2026-12-27T11:07:00.0",
+    "endGMT": "2026-12-27T11:08:00.0",
+    "activityLevel": 4.018808685920904
+   },
+   {
+    "startGMT": "2026-12-27T11:08:00.0",
+    "endGMT": "2026-12-27T11:09:00.0",
+    "activityLevel": 4.104349730519426
+   },
+   {
+    "startGMT": "2026-12-27T11:09:00.0",
+    "endGMT": "2026-12-27T11:10:00.0",
+    "activityLevel": 4.183970119509501
+   },
+   {
+    "startGMT": "2026-12-27T11:10:00.0",
+    "endGMT": "2026-12-27T11:11:00.0",
+    "activityLevel": 4.270751373221614
+   },
+   {
+    "startGMT": "2026-12-27T11:11:00.0",
+    "endGMT": "2026-12-27T11:12:00.0",
+    "activityLevel": 4.375146294286654
+   },
+   {
+    "startGMT": "2026-12-27T11:12:00.0",
+    "endGMT": "2026-12-27T11:13:00.0",
+    "activityLevel": 4.509122228481643
+   },
+   {
+    "startGMT": "2026-12-27T11:13:00.0",
+    "endGMT": "2026-12-27T11:14:00.0",
+    "activityLevel": 4.680498479381906
+   },
+   {
+    "startGMT": "2026-12-27T11:14:00.0",
+    "endGMT": "2026-12-27T11:15:00.0",
+    "activityLevel": 4.892314559532594
+   },
+   {
+    "startGMT": "2026-12-27T11:15:00.0",
+    "endGMT": "2026-12-27T11:16:00.0",
+    "activityLevel": 5.143243630172385
+   },
+   {
+    "startGMT": "2026-12-27T11:16:00.0",
+    "endGMT": "2026-12-27T11:17:00.0",
+    "activityLevel": 5.42571229662607
+   },
+   {
+    "startGMT": "2026-12-27T11:17:00.0",
+    "endGMT": "2026-12-27T11:18:00.0",
+    "activityLevel": 5.729885519680445
+   },
+   {
+    "startGMT": "2026-12-27T11:18:00.0",
+    "endGMT": "2026-12-27T11:19:00.0",
+    "activityLevel": 6.043825402359356
+   },
+   {
+    "startGMT": "2026-12-27T11:19:00.0",
+    "endGMT": "2026-12-27T11:20:00.0",
+    "activityLevel": 6.356954693249965
+   },
+   {
+    "startGMT": "2026-12-27T11:20:00.0",
+    "endGMT": "2026-12-27T11:21:00.0",
+    "activityLevel": 6.658820874351601
+   }
+  ],
+  "remSleepData": true,
+  "sleepLevels": [
+   {
+    "startGMT": "2026-12-27T03:10:57.0",
+    "endGMT": "2026-12-27T03:15:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T03:15:57.0",
+    "endGMT": "2026-12-27T04:08:57.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T04:08:57.0",
+    "endGMT": "2026-12-27T04:16:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T04:16:57.0",
+    "endGMT": "2026-12-27T04:29:57.0",
+    "activityLevel": 2.0
+   },
+   {
+    "startGMT": "2026-12-27T04:29:57.0",
+    "endGMT": "2026-12-27T04:38:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T04:38:57.0",
+    "endGMT": "2026-12-27T04:54:57.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T04:54:57.0",
+    "endGMT": "2026-12-27T05:34:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T05:34:57.0",
+    "endGMT": "2026-12-27T05:51:57.0",
+    "activityLevel": 2.0
+   },
+   {
+    "startGMT": "2026-12-27T05:51:57.0",
+    "endGMT": "2026-12-27T06:12:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T06:12:57.0",
+    "endGMT": "2026-12-27T07:00:57.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T07:00:57.0",
+    "endGMT": "2026-12-27T07:10:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T07:10:57.0",
+    "endGMT": "2026-12-27T07:37:57.0",
+    "activityLevel": 2.0
+   },
+   {
+    "startGMT": "2026-12-27T07:37:57.0",
+    "endGMT": "2026-12-27T07:42:57.0",
+    "activityLevel": 3.0
+   },
+   {
+    "startGMT": "2026-12-27T07:42:57.0",
+    "endGMT": "2026-12-27T08:58:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T08:58:57.0",
+    "endGMT": "2026-12-27T09:06:57.0",
+    "activityLevel": 3.0
+   },
+   {
+    "startGMT": "2026-12-27T09:06:57.0",
+    "endGMT": "2026-12-27T09:19:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T09:19:57.0",
+    "endGMT": "2026-12-27T09:20:57.0",
+    "activityLevel": 3.0
+   },
+   {
+    "startGMT": "2026-12-27T09:20:57.0",
+    "endGMT": "2026-12-27T09:30:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T09:30:57.0",
+    "endGMT": "2026-12-27T09:41:57.0",
+    "activityLevel": 3.0
+   },
+   {
+    "startGMT": "2026-12-27T09:41:57.0",
+    "endGMT": "2026-12-27T09:57:57.0",
+    "activityLevel": 1.0
+   },
+   {
+    "startGMT": "2026-12-27T09:57:57.0",
+    "endGMT": "2026-12-27T10:02:57.0",
+    "activityLevel": 0.0
+   },
+   {
+    "startGMT": "2026-12-27T10:02:57.0",
+    "endGMT": "2026-12-27T10:30:57.0",
+    "activityLevel": 1.0
+   }
+  ],
+  "sleepRestlessMoments": [
+   {
+    "value": 1,
+    "startGMT": 1798341057000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798341957000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798344837000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798347897000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798348077000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798349157000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798349337000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798349877000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798350057000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798350237000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798350417000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798350597000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798351317000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798355097000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798355457000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798355637000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798356177000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798356537000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798356717000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798356897000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798357437000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798357617000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798358697000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798359417000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798359957000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798360137000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798360317000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798360677000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798361397000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798361757000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798362477000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798362837000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798363377000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798363737000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798364637000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798365177000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798367337000
+   }
+  ],
+  "restlessMomentsCount": 40,
+  "wellnessEpochRespirationDataDTOList": [
+   {
+    "startTimeGMT": 1798341057000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798341120000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798341240000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798341360000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798341480000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798341600000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798341720000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798341840000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798341960000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798342080000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798342200000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798342320000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798342440000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798342560000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798342680000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798342800000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798342920000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798343040000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798343160000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798343280000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798343400000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798343520000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798343640000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798343760000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798343880000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798344000000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798344120000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798344240000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798344360000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798344480000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798344600000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798344720000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798344840000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798344960000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798345080000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798345200000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798345320000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798345440000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798345560000,
+    "respirationValue": 9.0
+   },
+   {
+    "startTimeGMT": 1798345680000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798345800000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798345920000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798346040000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798346160000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798346280000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798346400000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798346520000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798346640000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798346760000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798346880000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798347000000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798347120000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798347240000,
+    "respirationValue": 16.0
+   },
+   {
+    "startTimeGMT": 1798347360000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798347480000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798347600000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798347720000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798347840000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798347960000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798348080000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798348200000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798348320000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798348440000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798348560000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798348680000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798348800000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798348920000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798349040000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798349160000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798349280000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798349400000,
+    "respirationValue": 15.0
+   },
+   {
+    "startTimeGMT": 1798349520000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798349640000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798349760000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798349880000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798350000000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798350120000,
+    "respirationValue": 14.0
+   },
+   {
+    "startTimeGMT": 1798350240000,
+    "respirationValue": 14.0
+   },
+   {
+    "startTimeGMT": 1798350360000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798350480000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798350600000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798350720000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798350840000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798350960000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798351080000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798351200000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798351320000,
+    "respirationValue": 9.0
+   },
+   {
+    "startTimeGMT": 1798351440000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798351560000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798351680000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798351800000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798351920000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798352040000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798352160000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798352280000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798352400000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798352520000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798352640000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798352760000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798352880000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798353000000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798353120000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798353240000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798353360000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798353480000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798353600000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798353720000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798353840000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798353960000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798354080000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798354200000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798354320000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798354440000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798354560000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798354680000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798354800000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798354920000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798355040000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798355160000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798355280000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798355400000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798355520000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798355640000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798355760000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798355880000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798356000000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798356120000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798356240000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798356360000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798356480000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798356600000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798356720000,
+    "respirationValue": 15.0
+   },
+   {
+    "startTimeGMT": 1798356840000,
+    "respirationValue": 15.0
+   },
+   {
+    "startTimeGMT": 1798356960000,
+    "respirationValue": 16.0
+   },
+   {
+    "startTimeGMT": 1798357080000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798357200000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798357320000,
+    "respirationValue": 9.0
+   },
+   {
+    "startTimeGMT": 1798357440000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798357560000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798357680000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798357800000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798357920000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798358040000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798358160000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798358280000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798358400000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798358520000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798358640000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798358760000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798358880000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798359000000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798359120000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798359240000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798359360000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798359480000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798359600000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798359720000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798359840000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798359960000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798360080000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798360200000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798360320000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798360440000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798360560000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798360680000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798360800000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798360920000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798361040000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798361160000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798361280000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798361400000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798361520000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798361640000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798361760000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798361880000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798362000000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798362120000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798362240000,
+    "respirationValue": 14.0
+   },
+   {
+    "startTimeGMT": 1798362360000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798362480000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798362600000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798362720000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798362840000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798362960000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798363080000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798363200000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798363320000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798363440000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798363560000,
+    "respirationValue": 9.0
+   },
+   {
+    "startTimeGMT": 1798363680000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798363800000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798363920000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798364040000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798364160000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798364280000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798364400000,
+    "respirationValue": 14.0
+   },
+   {
+    "startTimeGMT": 1798364520000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798364640000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798364760000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798364880000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798365000000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798365120000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798365240000,
+    "respirationValue": 14.0
+   },
+   {
+    "startTimeGMT": 1798365360000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798365480000,
+    "respirationValue": 10.0
+   },
+   {
+    "startTimeGMT": 1798365600000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798365720000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798365840000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798365960000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798366080000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798366200000,
+    "respirationValue": 11.0
+   },
+   {
+    "startTimeGMT": 1798366320000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798366440000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798366560000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798366680000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798366800000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798366920000,
+    "respirationValue": 13.0
+   },
+   {
+    "startTimeGMT": 1798367040000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798367160000,
+    "respirationValue": 12.0
+   },
+   {
+    "startTimeGMT": 1798367280000,
+    "respirationValue": 13.0
+   }
+  ],
+  "wellnessEpochRespirationAveragesList": [
+   {
+    "epochEndTimestampGmt": 1798344000000,
+    "respirationAverageValue": 12.54,
+    "respirationHighValue": 13.0,
+    "respirationLowValue": 11.0
+   },
+   {
+    "epochEndTimestampGmt": 1798347600000,
+    "respirationAverageValue": 11.68,
+    "respirationHighValue": 16.0,
+    "respirationLowValue": 9.0
+   },
+   {
+    "epochEndTimestampGmt": 1798351200000,
+    "respirationAverageValue": 11.75,
+    "respirationHighValue": 16.0,
+    "respirationLowValue": 9.0
+   },
+   {
+    "epochEndTimestampGmt": 1798354800000,
+    "respirationAverageValue": 12.11,
+    "respirationHighValue": 14.0,
+    "respirationLowValue": 9.0
+   },
+   {
+    "epochEndTimestampGmt": 1798358400000,
+    "respirationAverageValue": 11.47,
+    "respirationHighValue": 16.0,
+    "respirationLowValue": 9.0
+   },
+   {
+    "epochEndTimestampGmt": 1798362000000,
+    "respirationAverageValue": 11.31,
+    "respirationHighValue": 14.0,
+    "respirationLowValue": 10.0
+   },
+   {
+    "epochEndTimestampGmt": 1798365600000,
+    "respirationAverageValue": 11.38,
+    "respirationHighValue": 15.0,
+    "respirationLowValue": 9.0
+   },
+   {
+    "epochEndTimestampGmt": 1798367400000,
+    "respirationAverageValue": -2.0,
+    "respirationHighValue": null,
+    "respirationLowValue": null
+   }
+  ],
+  "respirationVersion": 200,
+  "sleepHeartRate": [
+   {
+    "value": 51,
+    "startGMT": 1798341000000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798341120000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798341240000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798341360000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798341480000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798341600000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798341720000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798341840000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798341960000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798342080000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798342200000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798342320000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798342440000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798342560000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798342680000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798342800000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798342920000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798343040000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798343160000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798343280000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798343400000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798343520000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798343640000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798343760000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798343880000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798344000000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798344120000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798344240000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798344360000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798344480000
+   },
+   {
+    "value": 53,
+    "startGMT": 1798344600000
+   },
+   {
+    "value": 49,
+    "startGMT": 1798344720000
+   },
+   {
+    "value": 52,
+    "startGMT": 1798344840000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798344960000
+   },
+   {
+    "value": 55,
+    "startGMT": 1798345080000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798345200000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798345320000
+   },
+   {
+    "value": 49,
+    "startGMT": 1798345440000
+   },
+   {
+    "value": 55,
+    "startGMT": 1798345560000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798345680000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798345800000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798345920000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798346040000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798346160000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798346280000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798346400000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798346520000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798346640000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798346760000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798346880000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798347000000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798347120000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798347240000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798347360000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798347480000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798347600000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798347720000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798347840000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798347960000
+   },
+   {
+    "value": 57,
+    "startGMT": 1798348080000
+   },
+   {
+    "value": 56,
+    "startGMT": 1798348200000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798348320000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798348440000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798348560000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798348680000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798348800000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798348920000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798349040000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798349160000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798349280000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798349400000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798349520000
+   },
+   {
+    "value": 76,
+    "startGMT": 1798349640000
+   },
+   {
+    "value": 76,
+    "startGMT": 1798349760000
+   },
+   {
+    "value": 76,
+    "startGMT": 1798349880000
+   },
+   {
+    "value": 73,
+    "startGMT": 1798350000000
+   },
+   {
+    "value": 72,
+    "startGMT": 1798350120000
+   },
+   {
+    "value": 50,
+    "startGMT": 1798350240000
+   },
+   {
+    "value": 64,
+    "startGMT": 1798350360000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798350480000
+   },
+   {
+    "value": 50,
+    "startGMT": 1798350600000
+   },
+   {
+    "value": 49,
+    "startGMT": 1798350720000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798350840000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798350960000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798351080000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798351200000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798351320000
+   },
+   {
+    "value": 52,
+    "startGMT": 1798351440000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798351560000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798351680000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798351800000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798351920000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798352040000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798352160000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798352280000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798352400000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798352520000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798352640000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798352760000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798352880000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798353000000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798353120000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798353240000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798353360000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798353480000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798353600000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798353720000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798353840000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798353960000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798354080000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798354200000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798354320000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798354440000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798354560000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798354680000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798354800000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798354920000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798355040000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798355160000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798355280000
+   },
+   {
+    "value": 49,
+    "startGMT": 1798355400000
+   },
+   {
+    "value": 49,
+    "startGMT": 1798355520000
+   },
+   {
+    "value": 61,
+    "startGMT": 1798355640000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798355760000
+   },
+   {
+    "value": 49,
+    "startGMT": 1798355880000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798356000000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798356120000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798356240000
+   },
+   {
+    "value": 53,
+    "startGMT": 1798356360000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798356480000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798356600000
+   },
+   {
+    "value": 56,
+    "startGMT": 1798356720000
+   },
+   {
+    "value": 50,
+    "startGMT": 1798356840000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798356960000
+   },
+   {
+    "value": 54,
+    "startGMT": 1798357080000
+   },
+   {
+    "value": 60,
+    "startGMT": 1798357200000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798357320000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798357440000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798357560000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798357680000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798357800000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798357920000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798358040000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798358160000
+   },
+   {
+    "value": 42,
+    "startGMT": 1798358280000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798358400000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798358520000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798358640000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798358760000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798358880000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798359000000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798359120000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798359240000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798359360000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798359480000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798359600000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798359720000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798359840000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798359960000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798360080000
+   },
+   {
+    "value": 52,
+    "startGMT": 1798360200000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798360320000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798360440000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798360560000
+   },
+   {
+    "value": 42,
+    "startGMT": 1798360680000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798360800000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798360920000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798361040000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798361160000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798361280000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798361400000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798361520000
+   },
+   {
+    "value": 50,
+    "startGMT": 1798361640000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798361760000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798361880000
+   },
+   {
+    "value": 63,
+    "startGMT": 1798362000000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798362120000
+   },
+   {
+    "value": 52,
+    "startGMT": 1798362240000
+   },
+   {
+    "value": 56,
+    "startGMT": 1798362360000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798362480000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798362600000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798362720000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798362840000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798362960000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798363080000
+   },
+   {
+    "value": 54,
+    "startGMT": 1798363200000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798363320000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798363440000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798363560000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798363680000
+   },
+   {
+    "value": 44,
+    "startGMT": 1798363800000
+   },
+   {
+    "value": 50,
+    "startGMT": 1798363920000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798364040000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798364160000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798364280000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798364400000
+   },
+   {
+    "value": 53,
+    "startGMT": 1798364520000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798364640000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798364760000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798364880000
+   },
+   {
+    "value": 43,
+    "startGMT": 1798365000000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798365120000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798365240000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798365360000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798365480000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798365600000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798365720000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798365840000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798365960000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798366080000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798366200000
+   },
+   {
+    "value": 45,
+    "startGMT": 1798366320000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798366440000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798366560000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798366680000
+   },
+   {
+    "value": 46,
+    "startGMT": 1798366800000
+   },
+   {
+    "value": 48,
+    "startGMT": 1798366920000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798367040000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798367160000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798367280000
+   },
+   {
+    "value": 47,
+    "startGMT": 1798367400000
+   }
+  ],
+  "sleepStress": [
+   {
+    "value": 10,
+    "startGMT": 1798340940000
+   },
+   {
+    "value": 7,
+    "startGMT": 1798341120000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798341300000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798341480000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798341660000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798341840000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798342020000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798342200000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798342380000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798342560000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798342740000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798342920000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798343100000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798343280000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798343460000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798343640000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798343820000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798344000000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798344180000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798344360000
+   },
+   {
+    "value": 14,
+    "startGMT": 1798344540000
+   },
+   {
+    "value": 12,
+    "startGMT": 1798344720000
+   },
+   {
+    "value": 13,
+    "startGMT": 1798344900000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798345080000
+   },
+   {
+    "value": 7,
+    "startGMT": 1798345260000
+   },
+   {
+    "value": 10,
+    "startGMT": 1798345440000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798345620000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798345800000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798345980000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798346160000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798346340000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798346520000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798346700000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798346880000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798347060000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798347240000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798347420000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798347600000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798347780000
+   },
+   {
+    "value": 12,
+    "startGMT": 1798347960000
+   },
+   {
+    "value": 11,
+    "startGMT": 1798348140000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798348320000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798348500000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798348680000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798348860000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798349040000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798349220000
+   },
+   {
+    "value": 12,
+    "startGMT": 1798349400000
+   },
+   {
+    "value": 67,
+    "startGMT": 1798349580000
+   },
+   {
+    "value": 66,
+    "startGMT": 1798349760000
+   },
+   {
+    "value": 65,
+    "startGMT": 1798349940000
+   },
+   {
+    "value": 10,
+    "startGMT": 1798350120000
+   },
+   {
+    "value": 18,
+    "startGMT": 1798350300000
+   },
+   {
+    "value": 10,
+    "startGMT": 1798350480000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798350660000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798350840000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798351020000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798351200000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798351380000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798351560000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798351740000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798351920000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798352100000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798352280000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798352460000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798352640000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798352820000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798353000000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798353180000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798353360000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798353540000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798353720000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798353900000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798354080000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798354260000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798354440000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798354620000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798354800000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798354980000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798355160000
+   },
+   {
+    "value": 8,
+    "startGMT": 1798355340000
+   },
+   {
+    "value": 8,
+    "startGMT": 1798355520000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798355700000
+   },
+   {
+    "value": 7,
+    "startGMT": 1798355880000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798356060000
+   },
+   {
+    "value": 10,
+    "startGMT": 1798356240000
+   },
+   {
+    "value": 8,
+    "startGMT": 1798356420000
+   },
+   {
+    "value": 13,
+    "startGMT": 1798356600000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798356780000
+   },
+   {
+    "value": 9,
+    "startGMT": 1798356960000
+   },
+   {
+    "value": 8,
+    "startGMT": 1798357140000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798357320000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798357500000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798357680000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798357860000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798358040000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798358220000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798358400000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798358580000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798358760000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798358940000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798359120000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798359300000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798359480000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798359660000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798359840000
+   },
+   {
+    "value": 7,
+    "startGMT": 1798360020000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798360200000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798360380000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798360560000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798360740000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798360920000
+   },
+   {
+    "value": 1,
+    "startGMT": 1798361100000
+   },
+   {
+    "value": 2,
+    "startGMT": 1798361280000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798361460000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798361640000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798361820000
+   },
+   {
+    "value": 9,
+    "startGMT": 1798362000000
+   },
+   {
+    "value": 12,
+    "startGMT": 1798362180000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798362360000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798362540000
+   },
+   {
+    "value": 7,
+    "startGMT": 1798362720000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798362900000
+   },
+   {
+    "value": 11,
+    "startGMT": 1798363080000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798363260000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798363440000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798363620000
+   },
+   {
+    "value": 8,
+    "startGMT": 1798363800000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798363980000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798364160000
+   },
+   {
+    "value": 9,
+    "startGMT": 1798364340000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798364520000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798364700000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798364880000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798365060000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798365240000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798365420000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798365600000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798365780000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798365960000
+   },
+   {
+    "value": 3,
+    "startGMT": 1798366140000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798366320000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798366500000
+   },
+   {
+    "value": 4,
+    "startGMT": 1798366680000
+   },
+   {
+    "value": 6,
+    "startGMT": 1798366860000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798367040000
+   },
+   {
+    "value": 5,
+    "startGMT": 1798367220000
+   }
+  ],
+  "sleepBodyBattery": [
+   {
+    "value": 49,
+    "startGMT": 1798340940000
+   },
+   {
+    "value": 49,
+    "startGMT": 1798341120000
+   },
+   {
+    "value": 49,
+    "startGMT": 1798341300000
+   },
+   {
+    "value": 50,
+    "startGMT": 1798341480000
+   },
+   {
+    "value": 50,
+    "startGMT": 1798341660000
+   },
+   {
+    "value": 50,
+    "startGMT": 1798341840000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798342020000
+   },
+   {
+    "value": 51,
+    "startGMT": 1798342200000
+   },
+   {
+    "value": 52,
+    "startGMT": 1798342380000
+   },
+   {
+    "value": 52,
+    "startGMT": 1798342560000
+   },
+   {
+    "value": 53,
+    "startGMT": 1798342740000
+   },
+   {
+    "value": 54,
+    "startGMT": 1798342920000
+   },
+   {
+    "value": 54,
+    "startGMT": 1798343100000
+   },
+   {
+    "value": 54,
+    "startGMT": 1798343280000
+   },
+   {
+    "value": 54,
+    "startGMT": 1798343460000
+   },
+   {
+    "value": 55,
+    "startGMT": 1798343640000
+   },
+   {
+    "value": 56,
+    "startGMT": 1798343820000
+   },
+   {
+    "value": 56,
+    "startGMT": 1798344000000
+   },
+   {
+    "value": 56,
+    "startGMT": 1798344180000
+   },
+   {
+    "value": 57,
+    "startGMT": 1798344360000
+   },
+   {
+    "value": 57,
+    "startGMT": 1798344540000
+   },
+   {
+    "value": 57,
+    "startGMT": 1798344720000
+   },
+   {
+    "value": 58,
+    "startGMT": 1798344900000
+   },
+   {
+    "value": 58,
+    "startGMT": 1798345080000
+   },
+   {
+    "value": 58,
+    "startGMT": 1798345260000
+   },
+   {
+    "value": 59,
+    "startGMT": 1798345440000
+   },
+   {
+    "value": 59,
+    "startGMT": 1798345620000
+   },
+   {
+    "value": 59,
+    "startGMT": 1798345800000
+   },
+   {
+    "value": 60,
+    "startGMT": 1798345980000
+   },
+   {
+    "value": 61,
+    "startGMT": 1798346160000
+   },
+   {
+    "value": 61,
+    "startGMT": 1798346340000
+   },
+   {
+    "value": 62,
+    "startGMT": 1798346520000
+   },
+   {
+    "value": 63,
+    "startGMT": 1798346700000
+   },
+   {
+    "value": 63,
+    "startGMT": 1798346880000
+   },
+   {
+    "value": 64,
+    "startGMT": 1798347060000
+   },
+   {
+    "value": 64,
+    "startGMT": 1798347240000
+   },
+   {
+    "value": 65,
+    "startGMT": 1798347420000
+   },
+   {
+    "value": 66,
+    "startGMT": 1798347600000
+   },
+   {
+    "value": 67,
+    "startGMT": 1798347780000
+   },
+   {
+    "value": 67,
+    "startGMT": 1798347960000
+   },
+   {
+    "value": 68,
+    "startGMT": 1798348140000
+   },
+   {
+    "value": 68,
+    "startGMT": 1798348320000
+   },
+   {
+    "value": 69,
+    "startGMT": 1798348500000
+   },
+   {
+    "value": 70,
+    "startGMT": 1798348680000
+   },
+   {
+    "value": 71,
+    "startGMT": 1798348860000
+   },
+   {
+    "value": 71,
+    "startGMT": 1798349040000
+   },
+   {
+    "value": 72,
+    "startGMT": 1798349220000
+   },
+   {
+    "value": 73,
+    "startGMT": 1798349400000
+   },
+   {
+    "value": 73,
+    "startGMT": 1798349580000
+   },
+   {
+    "value": 74,
+    "startGMT": 1798349760000
+   },
+   {
+    "value": 74,
+    "startGMT": 1798349940000
+   },
+   {
+    "value": 74,
+    "startGMT": 1798350120000
+   },
+   {
+    "value": 74,
+    "startGMT": 1798350300000
+   },
+   {
+    "value": 75,
+    "startGMT": 1798350480000
+   },
+   {
+    "value": 76,
+    "startGMT": 1798350660000
+   },
+   {
+    "value": 76,
+    "startGMT": 1798350840000
+   },
+   {
+    "value": 77,
+    "startGMT": 1798351020000
+   },
+   {
+    "value": 78,
+    "startGMT": 1798351200000
+   },
+   {
+    "value": 78,
+    "startGMT": 1798351380000
+   },
+   {
+    "value": 80,
+    "startGMT": 1798351560000
+   },
+   {
+    "value": 80,
+    "startGMT": 1798351740000
+   },
+   {
+    "value": 81,
+    "startGMT": 1798351920000
+   },
+   {
+    "value": 81,
+    "startGMT": 1798352100000
+   },
+   {
+    "value": 83,
+    "startGMT": 1798352280000
+   },
+   {
+    "value": 83,
+    "startGMT": 1798352460000
+   },
+   {
+    "value": 83,
+    "startGMT": 1798352640000
+   },
+   {
+    "value": 83,
+    "startGMT": 1798352820000
+   },
+   {
+    "value": 84,
+    "startGMT": 1798353000000
+   },
+   {
+    "value": 84,
+    "startGMT": 1798353180000
+   },
+   {
+    "value": 84,
+    "startGMT": 1798353360000
+   },
+   {
+    "value": 85,
+    "startGMT": 1798353540000
+   },
+   {
+    "value": 85,
+    "startGMT": 1798353720000
+   },
+   {
+    "value": 85,
+    "startGMT": 1798353900000
+   },
+   {
+    "value": 85,
+    "startGMT": 1798354080000
+   },
+   {
+    "value": 86,
+    "startGMT": 1798354260000
+   },
+   {
+    "value": 86,
+    "startGMT": 1798354440000
+   },
+   {
+    "value": 86,
+    "startGMT": 1798354620000
+   },
+   {
+    "value": 86,
+    "startGMT": 1798354800000
+   },
+   {
+    "value": 87,
+    "startGMT": 1798354980000
+   },
+   {
+    "value": 87,
+    "startGMT": 1798355160000
+   },
+   {
+    "value": 88,
+    "startGMT": 1798355340000
+   },
+   {
+    "value": 88,
+    "startGMT": 1798355520000
+   },
+   {
+    "value": 88,
+    "startGMT": 1798355700000
+   },
+   {
+    "value": 88,
+    "startGMT": 1798355880000
+   },
+   {
+    "value": 89,
+    "startGMT": 1798356060000
+   },
+   {
+    "value": 89,
+    "startGMT": 1798356240000
+   },
+   {
+    "value": 89,
+    "startGMT": 1798356420000
+   },
+   {
+    "value": 89,
+    "startGMT": 1798356600000
+   },
+   {
+    "value": 90,
+    "startGMT": 1798356780000
+   },
+   {
+    "value": 90,
+    "startGMT": 1798356960000
+   },
+   {
+    "value": 90,
+    "startGMT": 1798357140000
+   },
+   {
+    "value": 90,
+    "startGMT": 1798357320000
+   },
+   {
+    "value": 90,
+    "startGMT": 1798357500000
+   },
+   {
+    "value": 91,
+    "startGMT": 1798357680000
+   },
+   {
+    "value": 92,
+    "startGMT": 1798357860000
+   },
+   {
+    "value": 92,
+    "startGMT": 1798358040000
+   },
+   {
+    "value": 93,
+    "startGMT": 1798358220000
+   },
+   {
+    "value": 93,
+    "startGMT": 1798358400000
+   },
+   {
+    "value": 93,
+    "startGMT": 1798358580000
+   },
+   {
+    "value": 93,
+    "startGMT": 1798358760000
+   },
+   {
+    "value": 94,
+    "startGMT": 1798358940000
+   },
+   {
+    "value": 94,
+    "startGMT": 1798359120000
+   },
+   {
+    "value": 94,
+    "startGMT": 1798359300000
+   },
+   {
+    "value": 94,
+    "startGMT": 1798359480000
+   },
+   {
+    "value": 94,
+    "startGMT": 1798359660000
+   },
+   {
+    "value": 95,
+    "startGMT": 1798359840000
+   },
+   {
+    "value": 95,
+    "startGMT": 1798360020000
+   },
+   {
+    "value": 95,
+    "startGMT": 1798360200000
+   },
+   {
+    "value": 95,
+    "startGMT": 1798360380000
+   },
+   {
+    "value": 95,
+    "startGMT": 1798360560000
+   },
+   {
+    "value": 96,
+    "startGMT": 1798360740000
+   },
+   {
+    "value": 96,
+    "startGMT": 1798360920000
+   },
+   {
+    "value": 96,
+    "startGMT": 1798361100000
+   },
+   {
+    "value": 96,
+    "startGMT": 1798361280000
+   },
+   {
+    "value": 97,
+    "startGMT": 1798361460000
+   },
+   {
+    "value": 97,
+    "startGMT": 1798361640000
+   },
+   {
+    "value": 97,
+    "startGMT": 1798361820000
+   },
+   {
+    "value": 97,
+    "startGMT": 1798362000000
+   },
+   {
+    "value": 97,
+    "startGMT": 1798362180000
+   },
+   {
+    "value": 97,
+    "startGMT": 1798362360000
+   },
+   {
+    "value": 97,
+    "startGMT": 1798362540000
+   },
+   {
+    "value": 97,
+    "startGMT": 1798362720000
+   },
+   {
+    "value": 98,
+    "startGMT": 1798362900000
+   },
+   {
+    "value": 98,
+    "startGMT": 1798363080000
+   },
+   {
+    "value": 98,
+    "startGMT": 1798363260000
+   },
+   {
+    "value": 98,
+    "startGMT": 1798363440000
+   },
+   {
+    "value": 98,
+    "startGMT": 1798363620000
+   },
+   {
+    "value": 98,
+    "startGMT": 1798363800000
+   },
+   {
+    "value": 98,
+    "startGMT": 1798363980000
+   },
+   {
+    "value": 98,
+    "startGMT": 1798364160000
+   },
+   {
+    "value": 99,
+    "startGMT": 1798364340000
+   },
+   {
+    "value": 99,
+    "startGMT": 1798364520000
+   },
+   {
+    "value": 99,
+    "startGMT": 1798364700000
+   },
+   {
+    "value": 99,
+    "startGMT": 1798364880000
+   },
+   {
+    "value": 99,
+    "startGMT": 1798365060000
+   },
+   {
+    "value": 99,
+    "startGMT": 1798365240000
+   },
+   {
+    "value": 99,
+    "startGMT": 1798365420000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798365600000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798365780000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798365960000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798366140000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798366320000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798366500000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798366680000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798366860000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798367040000
+   },
+   {
+    "value": 100,
+    "startGMT": 1798367220000
+   }
+  ],
+  "skinTempDataExists": false,
+  "hrvData": [
+   {
+    "value": 78.0,
+    "startGMT": 1798341057000
+   },
+   {
+    "value": 79.0,
+    "startGMT": 1798341357000
+   },
+   {
+    "value": 94.0,
+    "startGMT": 1798341657000
+   },
+   {
+    "value": 96.0,
+    "startGMT": 1798341957000
+   },
+   {
+    "value": 92.0,
+    "startGMT": 1798342257000
+   },
+   {
+    "value": 105.0,
+    "startGMT": 1798342557000
+   },
+   {
+    "value": 100.0,
+    "startGMT": 1798342857000
+   },
+   {
+    "value": 106.0,
+    "startGMT": 1798343157000
+   },
+   {
+    "value": 107.0,
+    "startGMT": 1798343457000
+   },
+   {
+    "value": 107.0,
+    "startGMT": 1798343757000
+   },
+   {
+    "value": 107.0,
+    "startGMT": 1798344057000
+   },
+   {
+    "value": 100.0,
+    "startGMT": 1798344357000
+   },
+   {
+    "value": 90.0,
+    "startGMT": 1798344657000
+   },
+   {
+    "value": 81.0,
+    "startGMT": 1798344957000
+   },
+   {
+    "value": 83.0,
+    "startGMT": 1798345257000
+   },
+   {
+    "value": 91.0,
+    "startGMT": 1798345557000
+   },
+   {
+    "value": 92.0,
+    "startGMT": 1798345857000
+   },
+   {
+    "value": 91.0,
+    "startGMT": 1798346157000
+   },
+   {
+    "value": 94.0,
+    "startGMT": 1798346457000
+   },
+   {
+    "value": 94.0,
+    "startGMT": 1798346757000
+   },
+   {
+    "value": 99.0,
+    "startGMT": 1798347057000
+   },
+   {
+    "value": 102.0,
+    "startGMT": 1798347357000
+   },
+   {
+    "value": 108.0,
+    "startGMT": 1798347657000
+   },
+   {
+    "value": 99.0,
+    "startGMT": 1798347957000
+   },
+   {
+    "value": 97.0,
+    "startGMT": 1798348257000
+   },
+   {
+    "value": 96.0,
+    "startGMT": 1798348557000
+   },
+   {
+    "value": 103.0,
+    "startGMT": 1798348857000
+   },
+   {
+    "value": 108.0,
+    "startGMT": 1798349157000
+   },
+   {
+    "value": 99.0,
+    "startGMT": 1798349457000
+   },
+   {
+    "value": 80.0,
+    "startGMT": 1798349757000
+   },
+   {
+    "value": 39.0,
+    "startGMT": 1798350057000
+   },
+   {
+    "value": 74.0,
+    "startGMT": 1798350657000
+   },
+   {
+    "value": 89.0,
+    "startGMT": 1798350957000
+   },
+   {
+    "value": 88.0,
+    "startGMT": 1798351257000
+   },
+   {
+    "value": 104.0,
+    "startGMT": 1798351557000
+   },
+   {
+    "value": 98.0,
+    "startGMT": 1798351857000
+   },
+   {
+    "value": 98.0,
+    "startGMT": 1798352157000
+   },
+   {
+    "value": 99.0,
+    "startGMT": 1798352457000
+   },
+   {
+    "value": 92.0,
+    "startGMT": 1798352757000
+   },
+   {
+    "value": 92.0,
+    "startGMT": 1798353057000
+   },
+   {
+    "value": 90.0,
+    "startGMT": 1798353357000
+   },
+   {
+    "value": 95.0,
+    "startGMT": 1798353657000
+   },
+   {
+    "value": 90.0,
+    "startGMT": 1798353957000
+   },
+   {
+    "value": 89.0,
+    "startGMT": 1798354257000
+   },
+   {
+    "value": 99.0,
+    "startGMT": 1798354557000
+   },
+   {
+    "value": 99.0,
+    "startGMT": 1798354857000
+   },
+   {
+    "value": 90.0,
+    "startGMT": 1798355157000
+   },
+   {
+    "value": 102.0,
+    "startGMT": 1798355457000
+   },
+   {
+    "value": 100.0,
+    "startGMT": 1798355757000
+   },
+   {
+    "value": 90.0,
+    "startGMT": 1798356057000
+   },
+   {
+    "value": 88.0,
+    "startGMT": 1798356357000
+   },
+   {
+    "value": 81.0,
+    "startGMT": 1798356657000
+   },
+   {
+    "value": 100.0,
+    "startGMT": 1798356957000
+   },
+   {
+    "value": 77.0,
+    "startGMT": 1798357257000
+   },
+   {
+    "value": 90.0,
+    "startGMT": 1798357557000
+   },
+   {
+    "value": 93.0,
+    "startGMT": 1798357857000
+   },
+   {
+    "value": 112.0,
+    "startGMT": 1798358157000
+   },
+   {
+    "value": 101.0,
+    "startGMT": 1798358457000
+   },
+   {
+    "value": 112.0,
+    "startGMT": 1798358757000
+   },
+   {
+    "value": 114.0,
+    "startGMT": 1798359057000
+   },
+   {
+    "value": 106.0,
+    "startGMT": 1798359357000
+   },
+   {
+    "value": 113.0,
+    "startGMT": 1798359657000
+   },
+   {
+    "value": 114.0,
+    "startGMT": 1798359957000
+   },
+   {
+    "value": 100.0,
+    "startGMT": 1798360257000
+   },
+   {
+    "value": 111.0,
+    "startGMT": 1798360557000
+   },
+   {
+    "value": 117.0,
+    "startGMT": 1798360857000
+   },
+   {
+    "value": 115.0,
+    "startGMT": 1798361157000
+   },
+   {
+    "value": 108.0,
+    "startGMT": 1798361457000
+   },
+   {
+    "value": 104.0,
+    "startGMT": 1798361757000
+   },
+   {
+    "value": 92.0,
+    "startGMT": 1798362057000
+   },
+   {
+    "value": 92.0,
+    "startGMT": 1798362357000
+   },
+   {
+    "value": 86.0,
+    "startGMT": 1798362657000
+   },
+   {
+    "value": 82.0,
+    "startGMT": 1798362957000
+   },
+   {
+    "value": 88.0,
+    "startGMT": 1798363257000
+   },
+   {
+    "value": 99.0,
+    "startGMT": 1798363557000
+   },
+   {
+    "value": 94.0,
+    "startGMT": 1798363857000
+   },
+   {
+    "value": 95.0,
+    "startGMT": 1798364157000
+   },
+   {
+    "value": 99.0,
+    "startGMT": 1798364457000
+   },
+   {
+    "value": 84.0,
+    "startGMT": 1798364757000
+   },
+   {
+    "value": 91.0,
+    "startGMT": 1798365057000
+   },
+   {
+    "value": 94.0,
+    "startGMT": 1798365357000
+   },
+   {
+    "value": 97.0,
+    "startGMT": 1798365657000
+   },
+   {
+    "value": 98.0,
+    "startGMT": 1798365957000
+   },
+   {
+    "value": 96.0,
+    "startGMT": 1798366257000
+   },
+   {
+    "value": 98.0,
+    "startGMT": 1798366557000
+   },
+   {
+    "value": 93.0,
+    "startGMT": 1798366857000
+   },
+   {
+    "value": 91.0,
+    "startGMT": 1798367157000
+   },
+   {
+    "value": 92.0,
+    "startGMT": 1798367457000
+   }
+  ],
+  "breathingDisruptionData": [
+   {
+    "value": 255,
+    "startGMT": 1798341057000,
+    "endGMT": 1798341057000
+   },
+   {
+    "value": 255,
+    "startGMT": 1798341057000,
+    "endGMT": 1798367457000
+   }
+  ],
+  "avgOvernightHrv": 95.0,
+  "hrvStatus": "BALANCED",
+  "bodyBatteryChange": 51,
+  "restingHeartRate": 44
  },
- "hrv": {},
+ "hrv": {
+  "userProfilePk": 105119040,
+  "hrvSummary": {
+   "calendarDate": "2026-12-27",
+   "weeklyAvg": 86,
+   "lastNightAvg": 95,
+   "lastNight5MinHigh": 117,
+   "baseline": {
+    "lowUpper": 75,
+    "balancedLow": 78,
+    "balancedUpper": 91,
+    "markerValue": 0.5576782
+   },
+   "status": "BALANCED",
+   "feedbackPhrase": "HRV_BALANCED_2",
+   "createTimeStamp": "2026-12-27T11:21:03.982"
+  },
+  "hrvReadings": [
+   {
+    "hrvValue": 78,
+    "readingTimeGMT": "2026-12-27T03:10:57.0",
+    "readingTimeLocal": "2026-12-27T04:10:57.0"
+   },
+   {
+    "hrvValue": 79,
+    "readingTimeGMT": "2026-12-27T03:15:57.0",
+    "readingTimeLocal": "2026-12-27T04:15:57.0"
+   },
+   {
+    "hrvValue": 94,
+    "readingTimeGMT": "2026-12-27T03:20:57.0",
+    "readingTimeLocal": "2026-12-27T04:20:57.0"
+   },
+   {
+    "hrvValue": 96,
+    "readingTimeGMT": "2026-12-27T03:25:57.0",
+    "readingTimeLocal": "2026-12-27T04:25:57.0"
+   },
+   {
+    "hrvValue": 92,
+    "readingTimeGMT": "2026-12-27T03:30:57.0",
+    "readingTimeLocal": "2026-12-27T04:30:57.0"
+   },
+   {
+    "hrvValue": 105,
+    "readingTimeGMT": "2026-12-27T03:35:57.0",
+    "readingTimeLocal": "2026-12-27T04:35:57.0"
+   },
+   {
+    "hrvValue": 100,
+    "readingTimeGMT": "2026-12-27T03:40:57.0",
+    "readingTimeLocal": "2026-12-27T04:40:57.0"
+   },
+   {
+    "hrvValue": 106,
+    "readingTimeGMT": "2026-12-27T03:45:57.0",
+    "readingTimeLocal": "2026-12-27T04:45:57.0"
+   },
+   {
+    "hrvValue": 107,
+    "readingTimeGMT": "2026-12-27T03:50:57.0",
+    "readingTimeLocal": "2026-12-27T04:50:57.0"
+   },
+   {
+    "hrvValue": 107,
+    "readingTimeGMT": "2026-12-27T03:55:57.0",
+    "readingTimeLocal": "2026-12-27T04:55:57.0"
+   },
+   {
+    "hrvValue": 107,
+    "readingTimeGMT": "2026-12-27T04:00:57.0",
+    "readingTimeLocal": "2026-12-27T05:00:57.0"
+   },
+   {
+    "hrvValue": 100,
+    "readingTimeGMT": "2026-12-27T04:05:57.0",
+    "readingTimeLocal": "2026-12-27T05:05:57.0"
+   },
+   {
+    "hrvValue": 90,
+    "readingTimeGMT": "2026-12-27T04:10:57.0",
+    "readingTimeLocal": "2026-12-27T05:10:57.0"
+   },
+   {
+    "hrvValue": 81,
+    "readingTimeGMT": "2026-12-27T04:15:57.0",
+    "readingTimeLocal": "2026-12-27T05:15:57.0"
+   },
+   {
+    "hrvValue": 83,
+    "readingTimeGMT": "2026-12-27T04:20:57.0",
+    "readingTimeLocal": "2026-12-27T05:20:57.0"
+   },
+   {
+    "hrvValue": 91,
+    "readingTimeGMT": "2026-12-27T04:25:57.0",
+    "readingTimeLocal": "2026-12-27T05:25:57.0"
+   },
+   {
+    "hrvValue": 92,
+    "readingTimeGMT": "2026-12-27T04:30:57.0",
+    "readingTimeLocal": "2026-12-27T05:30:57.0"
+   },
+   {
+    "hrvValue": 91,
+    "readingTimeGMT": "2026-12-27T04:35:57.0",
+    "readingTimeLocal": "2026-12-27T05:35:57.0"
+   },
+   {
+    "hrvValue": 94,
+    "readingTimeGMT": "2026-12-27T04:40:57.0",
+    "readingTimeLocal": "2026-12-27T05:40:57.0"
+   },
+   {
+    "hrvValue": 94,
+    "readingTimeGMT": "2026-12-27T04:45:57.0",
+    "readingTimeLocal": "2026-12-27T05:45:57.0"
+   },
+   {
+    "hrvValue": 99,
+    "readingTimeGMT": "2026-12-27T04:50:57.0",
+    "readingTimeLocal": "2026-12-27T05:50:57.0"
+   },
+   {
+    "hrvValue": 102,
+    "readingTimeGMT": "2026-12-27T04:55:57.0",
+    "readingTimeLocal": "2026-12-27T05:55:57.0"
+   },
+   {
+    "hrvValue": 108,
+    "readingTimeGMT": "2026-12-27T05:00:57.0",
+    "readingTimeLocal": "2026-12-27T06:00:57.0"
+   },
+   {
+    "hrvValue": 99,
+    "readingTimeGMT": "2026-12-27T05:05:57.0",
+    "readingTimeLocal": "2026-12-27T06:05:57.0"
+   },
+   {
+    "hrvValue": 97,
+    "readingTimeGMT": "2026-12-27T05:10:57.0",
+    "readingTimeLocal": "2026-12-27T06:10:57.0"
+   },
+   {
+    "hrvValue": 96,
+    "readingTimeGMT": "2026-12-27T05:15:57.0",
+    "readingTimeLocal": "2026-12-27T06:15:57.0"
+   },
+   {
+    "hrvValue": 103,
+    "readingTimeGMT": "2026-12-27T05:20:57.0",
+    "readingTimeLocal": "2026-12-27T06:20:57.0"
+   },
+   {
+    "hrvValue": 108,
+    "readingTimeGMT": "2026-12-27T05:25:57.0",
+    "readingTimeLocal": "2026-12-27T06:25:57.0"
+   },
+   {
+    "hrvValue": 99,
+    "readingTimeGMT": "2026-12-27T05:30:57.0",
+    "readingTimeLocal": "2026-12-27T06:30:57.0"
+   },
+   {
+    "hrvValue": 80,
+    "readingTimeGMT": "2026-12-27T05:35:57.0",
+    "readingTimeLocal": "2026-12-27T06:35:57.0"
+   },
+   {
+    "hrvValue": 39,
+    "readingTimeGMT": "2026-12-27T05:40:57.0",
+    "readingTimeLocal": "2026-12-27T06:40:57.0"
+   },
+   {
+    "hrvValue": 74,
+    "readingTimeGMT": "2026-12-27T05:50:57.0",
+    "readingTimeLocal": "2026-12-27T06:50:57.0"
+   },
+   {
+    "hrvValue": 89,
+    "readingTimeGMT": "2026-12-27T05:55:57.0",
+    "readingTimeLocal": "2026-12-27T06:55:57.0"
+   },
+   {
+    "hrvValue": 88,
+    "readingTimeGMT": "2026-12-27T06:00:57.0",
+    "readingTimeLocal": "2026-12-27T07:00:57.0"
+   },
+   {
+    "hrvValue": 104,
+    "readingTimeGMT": "2026-12-27T06:05:57.0",
+    "readingTimeLocal": "2026-12-27T07:05:57.0"
+   },
+   {
+    "hrvValue": 98,
+    "readingTimeGMT": "2026-12-27T06:10:57.0",
+    "readingTimeLocal": "2026-12-27T07:10:57.0"
+   },
+   {
+    "hrvValue": 98,
+    "readingTimeGMT": "2026-12-27T06:15:57.0",
+    "readingTimeLocal": "2026-12-27T07:15:57.0"
+   },
+   {
+    "hrvValue": 99,
+    "readingTimeGMT": "2026-12-27T06:20:57.0",
+    "readingTimeLocal": "2026-12-27T07:20:57.0"
+   },
+   {
+    "hrvValue": 92,
+    "readingTimeGMT": "2026-12-27T06:25:57.0",
+    "readingTimeLocal": "2026-12-27T07:25:57.0"
+   },
+   {
+    "hrvValue": 92,
+    "readingTimeGMT": "2026-12-27T06:30:57.0",
+    "readingTimeLocal": "2026-12-27T07:30:57.0"
+   },
+   {
+    "hrvValue": 90,
+    "readingTimeGMT": "2026-12-27T06:35:57.0",
+    "readingTimeLocal": "2026-12-27T07:35:57.0"
+   },
+   {
+    "hrvValue": 95,
+    "readingTimeGMT": "2026-12-27T06:40:57.0",
+    "readingTimeLocal": "2026-12-27T07:40:57.0"
+   },
+   {
+    "hrvValue": 90,
+    "readingTimeGMT": "2026-12-27T06:45:57.0",
+    "readingTimeLocal": "2026-12-27T07:45:57.0"
+   },
+   {
+    "hrvValue": 89,
+    "readingTimeGMT": "2026-12-27T06:50:57.0",
+    "readingTimeLocal": "2026-12-27T07:50:57.0"
+   },
+   {
+    "hrvValue": 99,
+    "readingTimeGMT": "2026-12-27T06:55:57.0",
+    "readingTimeLocal": "2026-12-27T07:55:57.0"
+   },
+   {
+    "hrvValue": 99,
+    "readingTimeGMT": "2026-12-27T07:00:57.0",
+    "readingTimeLocal": "2026-12-27T08:00:57.0"
+   },
+   {
+    "hrvValue": 90,
+    "readingTimeGMT": "2026-12-27T07:05:57.0",
+    "readingTimeLocal": "2026-12-27T08:05:57.0"
+   },
+   {
+    "hrvValue": 102,
+    "readingTimeGMT": "2026-12-27T07:10:57.0",
+    "readingTimeLocal": "2026-12-27T08:10:57.0"
+   },
+   {
+    "hrvValue": 100,
+    "readingTimeGMT": "2026-12-27T07:15:57.0",
+    "readingTimeLocal": "2026-12-27T08:15:57.0"
+   },
+   {
+    "hrvValue": 90,
+    "readingTimeGMT": "2026-12-27T07:20:57.0",
+    "readingTimeLocal": "2026-12-27T08:20:57.0"
+   },
+   {
+    "hrvValue": 88,
+    "readingTimeGMT": "2026-12-27T07:25:57.0",
+    "readingTimeLocal": "2026-12-27T08:25:57.0"
+   },
+   {
+    "hrvValue": 81,
+    "readingTimeGMT": "2026-12-27T07:30:57.0",
+    "readingTimeLocal": "2026-12-27T08:30:57.0"
+   },
+   {
+    "hrvValue": 100,
+    "readingTimeGMT": "2026-12-27T07:35:57.0",
+    "readingTimeLocal": "2026-12-27T08:35:57.0"
+   },
+   {
+    "hrvValue": 77,
+    "readingTimeGMT": "2026-12-27T07:40:57.0",
+    "readingTimeLocal": "2026-12-27T08:40:57.0"
+   },
+   {
+    "hrvValue": 90,
+    "readingTimeGMT": "2026-12-27T07:45:57.0",
+    "readingTimeLocal": "2026-12-27T08:45:57.0"
+   },
+   {
+    "hrvValue": 93,
+    "readingTimeGMT": "2026-12-27T07:50:57.0",
+    "readingTimeLocal": "2026-12-27T08:50:57.0"
+   },
+   {
+    "hrvValue": 112,
+    "readingTimeGMT": "2026-12-27T07:55:57.0",
+    "readingTimeLocal": "2026-12-27T08:55:57.0"
+   },
+   {
+    "hrvValue": 101,
+    "readingTimeGMT": "2026-12-27T08:00:57.0",
+    "readingTimeLocal": "2026-12-27T09:00:57.0"
+   },
+   {
+    "hrvValue": 112,
+    "readingTimeGMT": "2026-12-27T08:05:57.0",
+    "readingTimeLocal": "2026-12-27T09:05:57.0"
+   },
+   {
+    "hrvValue": 114,
+    "readingTimeGMT": "2026-12-27T08:10:57.0",
+    "readingTimeLocal": "2026-12-27T09:10:57.0"
+   },
+   {
+    "hrvValue": 106,
+    "readingTimeGMT": "2026-12-27T08:15:57.0",
+    "readingTimeLocal": "2026-12-27T09:15:57.0"
+   },
+   {
+    "hrvValue": 113,
+    "readingTimeGMT": "2026-12-27T08:20:57.0",
+    "readingTimeLocal": "2026-12-27T09:20:57.0"
+   },
+   {
+    "hrvValue": 114,
+    "readingTimeGMT": "2026-12-27T08:25:57.0",
+    "readingTimeLocal": "2026-12-27T09:25:57.0"
+   },
+   {
+    "hrvValue": 100,
+    "readingTimeGMT": "2026-12-27T08:30:57.0",
+    "readingTimeLocal": "2026-12-27T09:30:57.0"
+   },
+   {
+    "hrvValue": 111,
+    "readingTimeGMT": "2026-12-27T08:35:57.0",
+    "readingTimeLocal": "2026-12-27T09:35:57.0"
+   },
+   {
+    "hrvValue": 117,
+    "readingTimeGMT": "2026-12-27T08:40:57.0",
+    "readingTimeLocal": "2026-12-27T09:40:57.0"
+   },
+   {
+    "hrvValue": 115,
+    "readingTimeGMT": "2026-12-27T08:45:57.0",
+    "readingTimeLocal": "2026-12-27T09:45:57.0"
+   },
+   {
+    "hrvValue": 108,
+    "readingTimeGMT": "2026-12-27T08:50:57.0",
+    "readingTimeLocal": "2026-12-27T09:50:57.0"
+   },
+   {
+    "hrvValue": 104,
+    "readingTimeGMT": "2026-12-27T08:55:57.0",
+    "readingTimeLocal": "2026-12-27T09:55:57.0"
+   },
+   {
+    "hrvValue": 92,
+    "readingTimeGMT": "2026-12-27T09:00:57.0",
+    "readingTimeLocal": "2026-12-27T10:00:57.0"
+   },
+   {
+    "hrvValue": 92,
+    "readingTimeGMT": "2026-12-27T09:05:57.0",
+    "readingTimeLocal": "2026-12-27T10:05:57.0"
+   },
+   {
+    "hrvValue": 86,
+    "readingTimeGMT": "2026-12-27T09:10:57.0",
+    "readingTimeLocal": "2026-12-27T10:10:57.0"
+   },
+   {
+    "hrvValue": 82,
+    "readingTimeGMT": "2026-12-27T09:15:57.0",
+    "readingTimeLocal": "2026-12-27T10:15:57.0"
+   },
+   {
+    "hrvValue": 88,
+    "readingTimeGMT": "2026-12-27T09:20:57.0",
+    "readingTimeLocal": "2026-12-27T10:20:57.0"
+   },
+   {
+    "hrvValue": 99,
+    "readingTimeGMT": "2026-12-27T09:25:57.0",
+    "readingTimeLocal": "2026-12-27T10:25:57.0"
+   },
+   {
+    "hrvValue": 94,
+    "readingTimeGMT": "2026-12-27T09:30:57.0",
+    "readingTimeLocal": "2026-12-27T10:30:57.0"
+   },
+   {
+    "hrvValue": 95,
+    "readingTimeGMT": "2026-12-27T09:35:57.0",
+    "readingTimeLocal": "2026-12-27T10:35:57.0"
+   },
+   {
+    "hrvValue": 99,
+    "readingTimeGMT": "2026-12-27T09:40:57.0",
+    "readingTimeLocal": "2026-12-27T10:40:57.0"
+   },
+   {
+    "hrvValue": 84,
+    "readingTimeGMT": "2026-12-27T09:45:57.0",
+    "readingTimeLocal": "2026-12-27T10:45:57.0"
+   },
+   {
+    "hrvValue": 91,
+    "readingTimeGMT": "2026-12-27T09:50:57.0",
+    "readingTimeLocal": "2026-12-27T10:50:57.0"
+   },
+   {
+    "hrvValue": 94,
+    "readingTimeGMT": "2026-12-27T09:55:57.0",
+    "readingTimeLocal": "2026-12-27T10:55:57.0"
+   },
+   {
+    "hrvValue": 97,
+    "readingTimeGMT": "2026-12-27T10:00:57.0",
+    "readingTimeLocal": "2026-12-27T11:00:57.0"
+   },
+   {
+    "hrvValue": 98,
+    "readingTimeGMT": "2026-12-27T10:05:57.0",
+    "readingTimeLocal": "2026-12-27T11:05:57.0"
+   },
+   {
+    "hrvValue": 96,
+    "readingTimeGMT": "2026-12-27T10:10:57.0",
+    "readingTimeLocal": "2026-12-27T11:10:57.0"
+   },
+   {
+    "hrvValue": 98,
+    "readingTimeGMT": "2026-12-27T10:15:57.0",
+    "readingTimeLocal": "2026-12-27T11:15:57.0"
+   },
+   {
+    "hrvValue": 93,
+    "readingTimeGMT": "2026-12-27T10:20:57.0",
+    "readingTimeLocal": "2026-12-27T11:20:57.0"
+   },
+   {
+    "hrvValue": 91,
+    "readingTimeGMT": "2026-12-27T10:25:57.0",
+    "readingTimeLocal": "2026-12-27T11:25:57.0"
+   },
+   {
+    "hrvValue": 92,
+    "readingTimeGMT": "2026-12-27T10:30:57.0",
+    "readingTimeLocal": "2026-12-27T11:30:57.0"
+   }
+  ],
+  "startTimestampGMT": "2026-12-27T03:10:57.0",
+  "endTimestampGMT": "2026-12-27T10:30:57.0",
+  "startTimestampLocal": "2026-12-27T04:10:57.0",
+  "endTimestampLocal": "2026-12-27T11:30:57.0",
+  "sleepStartTimestampGMT": "2026-12-27T03:10:57.0",
+  "sleepEndTimestampGMT": "2026-12-27T10:30:57.0",
+  "sleepStartTimestampLocal": "2026-12-27T04:10:57.0",
+  "sleepEndTimestampLocal": "2026-12-27T11:30:57.0"
+ },
  "readiness": [
+  {
+   "userProfilePK": 105119040,
+   "calendarDate": "2026-12-27",
+   "timestamp": "2026-12-27T11:20:57.0",
+   "timestampLocal": "2026-12-27T12:20:57.0",
+   "deviceId": 3624100789,
+   "level": "MODERATE",
+   "feedbackLong": "MOD_RT_MOD_SS_GOOD",
+   "feedbackShort": "BOOSTED_BY_GOOD_SLEEP",
+   "score": 59,
+   "sleepScore": 80,
+   "sleepScoreFactorPercent": 70,
+   "sleepScoreFactorFeedback": "GOOD",
+   "recoveryTime": 1740,
+   "recoveryTimeFactorPercent": 53,
+   "recoveryTimeFactorFeedback": "MODERATE",
+   "acwrFactorPercent": 86,
+   "acwrFactorFeedback": "GOOD",
+   "acuteLoad": 353,
+   "stressHistoryFactorPercent": 89,
+   "stressHistoryFactorFeedback": "GOOD",
+   "hrvFactorPercent": 94,
+   "hrvFactorFeedback": "GOOD",
+   "hrvWeeklyAverage": 86,
+   "sleepHistoryFactorPercent": 74,
+   "sleepHistoryFactorFeedback": "GOOD",
+   "validSleep": true,
+   "inputContext": "AFTER_WAKEUP_RESET",
+   "primaryActivityTracker": true,
+   "recoveryTimeChangePhrase": "NO_CHANGE_SLEEP"
+  },
   {
    "userProfilePK": 105119040,
    "calendarDate": "2026-12-27",
@@ -79,9 +7042,109 @@
  ],
  "training_status": {
   "userId": 105119040,
-  "mostRecentVO2Max": null,
-  "mostRecentTrainingLoadBalance": null,
-  "mostRecentTrainingStatus": null,
+  "mostRecentVO2Max": {
+   "userId": 105119040,
+   "generic": {
+    "calendarDate": "2026-12-24",
+    "vo2MaxPreciseValue": 61.2,
+    "vo2MaxValue": 61.0,
+    "fitnessAge": null,
+    "fitnessAgeDescription": null,
+    "maxMetCategory": 0,
+    "sport": "RUNNING",
+    "subSport": "GENERIC"
+   },
+   "cycling": null,
+   "heatAltitudeAcclimation": {
+    "calendarDate": "2026-12-27",
+    "altitudeAcclimationDate": "2026-12-26",
+    "previousAltitudeAcclimationDate": "2026-12-26",
+    "heatAcclimationDate": "2026-12-26",
+    "previousHeatAcclimationDate": "2026-12-26",
+    "altitudeAcclimation": 0,
+    "previousAltitudeAcclimation": 0,
+    "heatAcclimationPercentage": 0,
+    "previousHeatAcclimationPercentage": 0,
+    "heatTrend": null,
+    "altitudeTrend": null,
+    "currentAltitude": 0,
+    "previousAltitude": 0,
+    "acclimationPercentage": 0,
+    "previousAcclimationPercentage": 0,
+    "altitudeAcclimationLocalTimestamp": "2026-12-27T00:05:57.0"
+   }
+  },
+  "mostRecentTrainingLoadBalance": {
+   "userId": 105119040,
+   "metricsTrainingLoadBalanceDTOMap": {
+    "3624100789": {
+     "calendarDate": "2026-12-27",
+     "deviceId": 3624100789,
+     "monthlyLoadAerobicLow": 563.5205,
+     "monthlyLoadAerobicHigh": 589.8905,
+     "monthlyLoadAnaerobic": 143.44237,
+     "monthlyLoadAerobicLowTargetMin": 544,
+     "monthlyLoadAerobicLowTargetMax": 1196,
+     "monthlyLoadAerobicHighTargetMin": 652,
+     "monthlyLoadAerobicHighTargetMax": 1305,
+     "monthlyLoadAnaerobicTargetMin": 217,
+     "monthlyLoadAnaerobicTargetMax": 652,
+     "trainingBalanceFeedbackPhrase": "AEROBIC_HIGH_SHORTAGE",
+     "primaryTrainingDevice": true
+    }
+   },
+   "recordedDevices": [
+    {
+     "deviceId": 3624100789,
+     "imageURL": "https://res.garmin.com/en/products/010-02809-10/v/c1_01_md.png",
+     "deviceName": "Forerunner 965 (2)",
+     "category": 0
+    }
+   ]
+  },
+  "mostRecentTrainingStatus": {
+   "userId": 105119040,
+   "latestTrainingStatusData": {
+    "3624100789": {
+     "calendarDate": "2026-12-27",
+     "sinceDate": "2026-12-27",
+     "weeklyTrainingLoad": null,
+     "trainingStatus": 4,
+     "timestamp": 1798370457000,
+     "deviceId": 3624100789,
+     "loadTunnelMin": null,
+     "loadTunnelMax": null,
+     "loadLevelTrend": null,
+     "sport": "RUNNING",
+     "subSport": "GENERIC",
+     "fitnessTrendSport": "RUNNING",
+     "fitnessTrend": 2,
+     "trainingStatusFeedbackPhrase": "MAINTAINING_2",
+     "trainingPaused": false,
+     "acuteTrainingLoadDTO": {
+      "acwrPercent": 47,
+      "acwrStatus": "OPTIMAL",
+      "acwrStatusFeedback": "FEEDBACK_2",
+      "dailyTrainingLoadAcute": 353,
+      "maxTrainingLoadChronic": 475.5,
+      "minTrainingLoadChronic": 253.60000000000002,
+      "dailyTrainingLoadChronic": 317,
+      "dailyAcuteChronicWorkloadRatio": 1.1
+     },
+     "primaryTrainingDevice": true
+    }
+   },
+   "recordedDevices": [
+    {
+     "deviceId": 3624100789,
+     "imageURL": "https://res.garmin.com/en/products/010-02809-10/v/c1_01_md.png",
+     "deviceName": "Forerunner 965 (2)",
+     "category": 0
+    }
+   ],
+   "showSelector": false,
+   "lastPrimarySyncDate": "2026-12-27"
+  },
   "heatAltitudeAcclimationDTO": null
  },
  "stats_yesterday": {
